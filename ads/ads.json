@@ -25,6 +25,146 @@
  ],
  "concepten": [
   {
+   "code": "K1A",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "Kerstvakantie · elke dag open",
+   "invalshoek": "Hook: “Kerstvakantie?” Kalender 19 dec t/m 3 jan, 25 dec en 1 jan zichtbaar dicht, tijden en infokaart.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/K1A_feed.jpg",
+    "story": "beelden/K1A_story.jpg",
+    "reels": "beelden/K1A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Kerstvakantie? Wij zijn elke dag open, van zaterdag 19 december tot en met zondag 3 januari. Ook op maandag en dinsdag, op tweede kerstdag en op oudejaarsdag. Alleen op 25 december en 1 januari zijn we dicht.\n\nSpelen bij Beelen, Doklaan 40, Rotterdam-Zuid. Ma t/m za 10:00-17:00, zo 12:30-17:00. € 10 per persoon, baby jonger dan 1 jaar gratis. Koop je tickets online.",
+     "Welke dag past jullie het best? In de kerstvakantie is Spelen bij Beelen elke dag open, ook op maandag en dinsdag.\n\nBinnen en buiten spelen voor kinderen van 0 tot 12 jaar, aan de Maashaven in Rotterdam-Zuid. Geen tijdsloten: kom wanneer het jou uitkomt. Koop je tickets online.",
+     "Tweede kerstdag of oudejaarsdag nog vrij? Dan zijn wij gewoon open.\n\nMa t/m za 10:00-17:00, zo 12:30-17:00, tot en met 3 januari. € 10 per persoon, met een rondje in de Beelen Eye erbij. Koop je tickets online."
+    ],
+    "koppen": [
+     "Kerstvakantie? Elke dag open",
+     "Ook op 2e kerstdag open",
+     "19 dec t/m 3 jan elke dag open"
+    ],
+    "beschrijving": "25 dec en 1 jan dicht",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/kerstvakantie"
+  },
+  {
+   "code": "K1B",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "Kerstvakantie · koud of nat",
+   "invalshoek": "Hook: “Koud of nat?” Overdekt: grote zandbak, rolschaatsbaan en Verkeersstad Harvey.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/K1B_feed.jpg",
+    "story": "beelden/K1B_story.jpg",
+    "reels": "beelden/K1B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Koud of nat? Dan speel je gewoon door. De grote zandbak, de rolschaatsbaan en Verkeersstad Harvey zijn overdekt.\n\nSpelen bij Beelen, Doklaan 40, Rotterdam-Zuid. In de kerstvakantie elke dag open t/m 3 januari, dicht op 25 december en 1 januari. € 10 per persoon. Koop je tickets online.",
+     "Regent het in de kerstvakantie? Binnen gaan ze zelf aan de slag: zandbak, rolschaatsen en skelteren door Verkeersstad Harvey.\n\nBinnen en buiten spelen voor 0 tot 12 jaar, elke dag van de vakantie open. Geen tijdsloten. Koop je tickets online.",
+     "Te koud voor de speeltuin? Bij ons speel je overdekt verder, aan de Maashaven in Rotterdam-Zuid.\n\nMa t/m za 10:00-17:00, zo 12:30-17:00. € 10 per persoon, baby jonger dan 1 jaar gratis, rondje Beelen Eye erbij. Koop je tickets online."
+    ],
+    "koppen": [
+     "Koud of nat? Je speelt door",
+     "Zandbak en rolschaatsbaan overdekt",
+     "Binnen spelen in de vakantie"
+    ],
+    "beschrijving": "Overdekt, elke dag open",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/kerstvakantie"
+  },
+  {
+   "code": "K1C",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "Kerstvakantie · geen tijdslot",
+   "invalshoek": "Hook: “Nog niks gepland voor de vakantie?” Ticket van € 10 met geen tijdsloten, rondje Beelen Eye en baby gratis.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/K1C_feed.jpg",
+    "story": "beelden/K1C_story.jpg",
+    "reels": "beelden/K1C_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Nog niks gepland voor de vakantie? Kom wanneer het jou uitkomt: er zijn geen tijdsloten en je blijft zo lang de kinderen willen.\n\nSpelen bij Beelen, Doklaan 40, Rotterdam-Zuid. Elke dag open t/m 3 januari, dicht op 25 december en 1 januari. Plan je dag en koop je tickets online.",
+     "Wat gaan we doen in de vakantie? Voor € 10 per persoon speel je binnen en buiten, en een rondje in de Beelen Eye zit erbij.\n\nVanaf 1 jaar betaal je € 10, baby's jonger dan 1 jaar zijn gratis. Voor kinderen van 0 tot 12 jaar. Plan je dag en koop je tickets online.",
+     "Nog een dag zonder plan? Geen tijdslot nodig, je komt gewoon wanneer het past.\n\nMa t/m za 10:00-17:00, zo 12:30-17:00, aan de Maashaven met metrohalte Maashaven. € 10 per persoon, rondje Beelen Eye erbij. Plan je dag en koop je tickets online."
+    ],
+    "koppen": [
+     "Kom wanneer het jou uitkomt",
+     "€ 10 p.p., geen tijdsloten",
+     "Incl. rondje Beelen Eye"
+    ],
+    "beschrijving": "Geen tijdsloten, € 10 p.p.",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/kerstvakantie"
+  },
+  {
+   "code": "K2A",
+   "set": "Overwegen",
+   "stap": "Overwegen",
+   "titel": "Kerstvakantie · nog een dag vrij (retargeting)",
+   "invalshoek": "Hook: “Nog een dag vrij in de vakantie?” Elke dag open t/m 3 januari. Ook in de set Afmaken.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/K2A_feed.jpg",
+    "story": "beelden/K2A_story.jpg",
+    "reels": "beelden/K2A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Nog een dag vrij in de vakantie? Spelen bij Beelen is elke dag open tot en met 3 januari, ook op maandag en dinsdag.\n\nDoklaan 40, Rotterdam-Zuid. Dicht op 25 december en 1 januari. € 10 per persoon, geen tijdsloten. Koop je tickets online.",
+     "Nog plek in de vakantieplanning? Kom wanneer het jou uitkomt en blijf zo lang de kinderen willen.\n\nMa t/m za 10:00-17:00, zo 12:30-17:00. Rondje Beelen Eye zit bij je ticket. Koop je tickets online.",
+     "Al een dag gekozen? Binnen en buiten spelen voor 0 tot 12 jaar, ook als het koud of nat is.\n\n€ 10 per persoon, baby jonger dan 1 jaar gratis. Koop je tickets online."
+    ],
+    "koppen": [
+     "Nog een dag vrij in de vakantie?",
+     "Elke dag open t/m 3 januari",
+     "€ 10 p.p., geen tijdsloten"
+    ],
+    "beschrijving": "Elke dag open t/m 3 jan",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/kerstvakantie"
+  },
+  {
+   "code": "K2B",
+   "set": "Overwegen",
+   "stap": "Overwegen",
+   "titel": "Kerstvakantie · binnen en buiten (retargeting)",
+   "invalshoek": "Hook: “Nog een dag vrij in de vakantie?” Binnen en buiten, € 10 p.p. Ook in de set Afmaken.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/K2B_feed.jpg",
+    "story": "beelden/K2B_story.jpg",
+    "reels": "beelden/K2B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Nog een dag vrij in de vakantie? Binnen en buiten spelen voor € 10 per persoon, met een rondje in de Beelen Eye erbij.\n\nSpelen bij Beelen, Doklaan 40, Rotterdam-Zuid. Elke dag open t/m 3 januari, dicht op 25 december en 1 januari. Koop je tickets online.",
+     "Koud buiten? Zandbak, rolschaatsbaan en Verkeersstad Harvey zijn overdekt.\n\nIn de kerstvakantie elke dag open, ma t/m za 10:00-17:00, zo 12:30-17:00. Geen tijdsloten. Koop je tickets online.",
+     "Nog niet geweest deze vakantie? Kom wanneer het jou uitkomt, voor kinderen van 0 tot 12 jaar.\n\n€ 10 per persoon, baby jonger dan 1 jaar gratis. Koop je tickets online."
+    ],
+    "koppen": [
+     "Binnen en buiten, € 10 p.p.",
+     "Nog een dag vrij in de vakantie?",
+     "Overdekt spelen in Rotterdam-Zuid"
+    ],
+    "beschrijving": "Binnen en buiten spelen",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/kerstvakantie"
+  },
+  {
    "code": "C1A",
    "set": "Werving",
    "stap": "Zien",
