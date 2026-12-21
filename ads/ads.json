@@ -1,0 +1,435 @@
+{
+ "_uitleg": "Manifest van de advertentiegalerij (advertenties/). Paden zijn relatief aan deze map ads/. Lege velden (null of []) tonen een plaatshouder 'wordt gerenderd'. Teksten vullen: node tools/manifest-vul.mjs (leest klanten/zuidyard/data/sbb-strategie-2026-12/teksten/<CODE>.json en zoekt beelden/<CODE>_{feed,story,reels}.jpg en video/<CODE>_{916,45}.{mp4,jpg}).",
+ "bijgewerkt": "2026-12-21",
+ "sets": [
+  {
+   "set": "Werving",
+   "stap": "Zien",
+   "doelgroep": "Gezinnen met kinderen 0 tot 12, binnen 30 km van de Doklaan"
+  },
+  {
+   "set": "Overwegen",
+   "stap": "Overwegen",
+   "doelgroep": "Sitebezoekers 30 dagen zonder aankoop, videokijkers 50%, betrokkenen Instagram en Facebook"
+  },
+  {
+   "set": "Afmaken",
+   "stap": "Afmaken",
+   "doelgroep": "Winkelwagen of afrekenen in de laatste 14 dagen, niet betaald"
+  },
+  {
+   "set": "Terugkomen",
+   "stap": "Terugkomen",
+   "doelgroep": "Kopers van de laatste 540 dagen"
+  }
+ ],
+ "concepten": [
+  {
+   "code": "C1",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "Hier spelen ze zelf",
+   "invalshoek": "De positionering: kinderen in actie, zelf klimmen en rijden. Geen draaimolens, geen harde muziek. Geen prijs nodig.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/C1_feed.jpg",
+    "story": "beelden/C1_story.jpg",
+    "reels": "beelden/C1_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Klimmen, rolschaatsen en zelf skelteren in Rotterdam-Zuid. Bij Spelen bij Beelen kijken kinderen niet toe, ze gaan zelf aan de slag.",
+     "Een speelpark zonder draaimolens, achtbanen of elektrische apparaten. Hier spelen ze zelf: klimmen, graven, rolschaatsen en skelteren.",
+     "Niet kijken hoe iets beweegt, maar zelf bewegen. Dat is Spelen bij Beelen, de speelhaven van Rotterdam. Buiten als het kan en binnen als het regent.",
+     "Op zoek naar een dagje uit waar je kinderen echt spelen? Bij Spelen bij Beelen klimmen, rollen en rijden ze zelf. Geen harde muziek, geen knipperende attracties.",
+     "Spelen hoeft niet ingewikkeld te zijn. Touwbruggen, trampolines, een overdekte rolschaatsbaan en Frenky World voor de kleinsten. € 10 per persoon, geen tijdsloten."
+    ],
+    "koppen": [
+     "Hier spelen ze zelf",
+     "Zelf klimmen, rollen en rijden",
+     "Geen draaimolens, wel zelf spelen",
+     "Speelpark voor 0 tot 12 jaar",
+     "Binnen en buiten spelen in Rotterdam"
+    ],
+    "beschrijving": "€ 10 p.p., geen tijdsloten",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/"
+  },
+  {
+   "code": "C2",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "€ 10 alles-in",
+   "invalshoek": "Opvolger van de winnaar “Prijs € 10”: een gigantische € 10 met wat erin zit, het hele park, een rondje Beelen Eye en Frenky World.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/C2_feed.jpg",
+    "story": "beelden/C2_story.jpg",
+    "reels": "beelden/C2_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Een hele dag spelen voor € 10 per persoon. Het hele park binnen en buiten, een rondje in de Beelen Eye en Frenky World zitten erin. Geen tijdsloten.",
+     "Eén prijs voor het hele park: € 10 per persoon, voor kinderen van 1 tot 12 en volwassenen. Baby's jonger dan 1 jaar zijn gratis.",
+     "Wat zit er in je ticket van € 10? Zandbak, rolschaatsbaan, Verkeersstad Harvey, speeltuin, trampolines, Frenky World en een rondje in de Beelen Eye.",
+     "Eén prijs voor het hele park, binnen en buiten. Bij Spelen bij Beelen betaal je € 10 per persoon en speel je de hele dag, zonder tijdsloten.",
+     "Koop je tickets online of aan de kassa, het is dezelfde prijs: € 10 per persoon. Toch een andere dag? Je datum wijzigen kan."
+    ],
+    "koppen": [
+     "€ 10 p.p. Alles erin",
+     "Eén prijs voor het hele park",
+     "Incl. rondje Beelen Eye",
+     "Geen tijdsloten, baby's gratis",
+     "Hele dag spelen voor € 10"
+    ],
+    "beschrijving": "Incl. rondje Beelen Eye",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/tickets-en-prijzen"
+  },
+  {
+   "code": "C3",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "Frenky World",
+   "invalshoek": "Een hele stad op peuterhoogte (0 t/m 6): supermarkt, bakker, pizzeria, politie, dierenarts. Inbegrepen bij het ticket.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/C3_feed.jpg",
+    "story": "beelden/C3_story.jpg",
+    "reels": "beelden/C3_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Boodschappen doen, pizza bakken en dierenarts spelen. Frenky World is een hele stad op peuterhoogte, voor 0 t/m 6 jaar en inbegrepen bij je ticket.",
+     "Supermarkt, bakker, pizzeria, bloemenwinkel, politiebureau en dierenarts, allemaal op peuterhoogte. Frenky World zit bij je ticket.",
+     "Speelt je kleintje graag winkeltje? In Frenky World staat een hele stad klaar, met ballenbak en klimtoestel. Voor 0 t/m 6 jaar, samen met jou.",
+     "Binnen spelen met je peuter in Rotterdam-Zuid. Frenky World is een rollenspelstad voor 0 t/m 6 jaar, inbegrepen bij je ticket van € 10 per persoon.",
+     "Zelf de boodschappen afrekenen, brood verkopen bij de bakker of agent zijn op het politiebureau. Frenky World bij Spelen bij Beelen, voor 0 t/m 6 jaar."
+    ],
+    "koppen": [
+     "Een hele stad op peuterhoogte",
+     "Frenky World: 0 t/m 6 jaar",
+     "Inbegrepen bij je ticket",
+     "Winkeltje spelen, maar dan echt",
+     "Binnen spelen met je peuter"
+    ],
+    "beschrijving": "Inbegrepen bij je ticket",
+    "cta": "LEARN_MORE"
+   },
+   "url": "https://www.spelenbijbeelen.nl/wat-is-er-te-doen"
+  },
+  {
+   "code": "C4",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "Regen? Binnen.",
+   "invalshoek": "Overdekt spelen als het regent: de grote zandbak, de rolschaatsbaan en Verkeersstad Harvey.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/C4_feed.jpg",
+    "story": "beelden/C4_story.jpg",
+    "reels": "beelden/C4_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Regent het? Dan spelen we binnen: de rolschaatsbaan, Verkeersstad Harvey en Frenky World zijn allemaal binnen.\n\nOok de grote zandbak is overdekt. Voor kinderen van 0 tot 12 jaar, € 10 per persoon inclusief een rondje Beelen Eye. Geen tijdsloten.",
+     "Natte zaterdag? Rolschaatsen, skelteren door Verkeersstad Harvey en spelen in Frenky World: allemaal binnen.\n\nRolschaatsen leen je gratis (vanaf maat 32). Baby's jonger dan 1 jaar zijn gratis.",
+     "Buiten als het kan en binnen als het regent. Zo spelen kinderen van 0 tot 12 jaar bij Spelen bij Beelen.\n\nGeen draaimolens of harde muziek: hier gaan ze zelf aan de slag. € 10 per persoon voor het hele park.",
+     "Regen in de lucht? Bij Spelen bij Beelen zijn de zandbak, de rolschaatsbaan en Verkeersstad Harvey overdekt.\n\nGeen tijdsloten, en je datum wijzigen kan.",
+     "Peuter of kleuter thuis en het regent? Frenky World is indoor, voor 0 t/m 6 jaar met ouders, en zit bij je ticket.\n\nDaarnaast overdekt: de grote zandbak, de rolschaatsbaan en Verkeersstad Harvey. € 10 per persoon."
+    ],
+    "koppen": [
+     "Regent het? Dan spelen we binnen.",
+     "Overdekt spelen in Rotterdam-Zuid",
+     "Rolschaatsen, skelters, Frenky World",
+     "€ 10 p.p., binnen en buiten",
+     "Geen tijdsloten, wel een plan B"
+    ],
+    "beschrijving": "Overdekt spelen, 0 tot 12 jaar",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/binnen-spelen"
+  },
+  {
+   "code": "C5",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "Verkeersstad Harvey",
+   "invalshoek": "Kinderen rijden zelf in skelters door een echte verkeersstad met wasstraat en tankstation.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/C5_feed.jpg",
+    "story": "beelden/C5_story.jpg",
+    "reels": "beelden/C5_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Hier rijden ze zelf. In een skelter door Verkeersstad Harvey, langs de wasstraat, het tankstation en het politiebureau.\n\nOverdekt, en inbegrepen bij je ticket van € 10 per persoon. Spelen bij Beelen, Rotterdam-Zuid.",
+     "Even tanken, door de wasstraat en langs het politiebureau. In Verkeersstad Harvey sturen kinderen zelf.\n\nGeen draaimolens of elektrische apparaten: hier bewegen ze zelf. € 10 per persoon voor het hele park.",
+     "Skelteren door een echte verkeersstad, ook als het regent: Verkeersstad Harvey is overdekt.\n\nVoor kinderen van 0 tot 12 jaar. € 10 per persoon, inclusief een rondje in de Beelen Eye. Geen tijdsloten.",
+     "Niet kijken hoe iets beweegt, maar zelf bewegen. Dat is Verkeersstad Harvey bij Spelen bij Beelen.\n\nMet wasstraat, tankstation en politiebureau. Inbegrepen bij je ticket van € 10.",
+     "Wie stuurt er vandaag? Bij Spelen bij Beelen rijden kinderen zelf door Verkeersstad Harvey, met wasstraat en tankstation.\n\nDaarna nog de zandbak, rolschaatsen en de speeltuin. Eén prijs: € 10 per persoon."
+    ],
+    "koppen": [
+     "Hier rijden ze zelf.",
+     "Skelteren door Verkeersstad Harvey",
+     "Wasstraat, tankstation, politie",
+     "Overdekt, en inbegrepen bij € 10",
+     "Zelf sturen in Rotterdam-Zuid"
+    ],
+    "beschrijving": "Inbegrepen bij je ticket",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/wat-is-er-te-doen"
+  },
+  {
+   "code": "C6",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "Zoveel te doen",
+   "invalshoek": "Opvolger van de beste video als beeld: een dagprogramma met zes dingen die je doet, van zandbak tot rondje Beelen Eye.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/C6_feed.jpg",
+    "story": "beelden/C6_story.jpg",
+    "reels": "beelden/C6_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Zoveel te doen op één dag: rolschaatsen, Verkeersstad Harvey, Frenky World, klimmen, glijden en de Beelen Eye.\n\nEén prijs voor het hele park: € 10 per persoon, inclusief een rondje in de Beelen Eye. Baby's jonger dan 1 jaar gratis.",
+     "Graven, rolschaatsen, skelteren, klimmen en een rondje in de Beelen Eye. Allemaal voor € 10 per persoon.\n\nSpelen bij Beelen in Rotterdam-Zuid, voor kinderen van 0 tot 12 jaar. Geen tijdsloten.",
+     "Eén ticket, het hele park. Binnen en buiten, van de grote zandbak tot Frenky World voor 0 t/m 6 jaar.\n\nRolschaatsen leen je gratis (vanaf maat 32). € 10 per persoon, inclusief een rondje Beelen Eye.",
+     "Spelen hoeft niet ingewikkeld te zijn. Geen draaimolens of elektrische apparaten, wel een zandbak en een speeltuin.\n\nPlus Verkeersstad Harvey en Frenky World. € 10 per persoon, geen tijdsloten.",
+     "Een hele dag zelf spelen voor € 10 per persoon. Binnen als het regent, buiten als het kan.\n\nZandbak, rolschaatsen, Verkeersstad Harvey, Frenky World, trampolines en een rondje in de Beelen Eye."
+    ],
+    "koppen": [
+     "Zoveel te doen. € 10 p.p.",
+     "Eén prijs voor het hele park",
+     "Zes dingen, één ticket",
+     "Binnen en buiten, 0 tot 12 jaar",
+     "Incl. een rondje Beelen Eye"
+    ],
+    "beschrijving": "€ 10 p.p., geen tijdsloten",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/"
+  },
+  {
+   "code": "R1",
+   "set": "Afmaken",
+   "stap": "Afmaken",
+   "titel": "Je dag staat nog klaar",
+   "invalshoek": "Een e-ticket: € 10 per persoon, geen tijdslot, datum wijzigen kan. Vriendelijk, geen druk.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/R1_feed.jpg",
+    "story": "beelden/R1_story.jpg",
+    "reels": "beelden/R1_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Je speeldag bij Spelen bij Beelen staat nog klaar. € 10 per persoon, geen tijdslot en de datum wijzigen kan altijd.",
+     "Kies je dag en kom spelen wanneer het jullie uitkomt. Geen tijdsloten, en lukt het toch niet, dan wijzig je de datum.",
+     "Eén prijs voor het hele park, binnen en buiten: € 10 per persoon. Online betaal je hetzelfde als aan de kassa.",
+     "Nog even twijfelen? Baby's jonger dan 1 jaar zijn gratis en je komt wanneer het jullie uitkomt, wo t/m zo.",
+     "Hier spelen ze zelf: zandbak, rolschaatsbaan, Verkeersstad Harvey en Frenky World. Je tickets staan nog klaar."
+    ],
+    "koppen": [
+     "Je speeldag staat nog klaar",
+     "€ 10 p.p., geen tijdslot",
+     "Datum wijzigen kan",
+     "Hele park voor € 10 per persoon",
+     "Rond je tickets rustig af"
+    ],
+    "beschrijving": "Geen tijdslot, datum wijzigen",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://tickets.spelenbijbeelen.nl/"
+  },
+  {
+   "code": "R2",
+   "set": "Overwegen",
+   "stap": "Overwegen",
+   "titel": "Dit zit er allemaal in",
+   "invalshoek": "Drie grote tegels met wat veel bezoekers missen: Frenky World, rolschaatsen gratis te leen, rondje Beelen Eye.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/R2_feed.jpg",
+    "story": "beelden/R2_story.jpg",
+    "reels": "beelden/R2_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Ontdek Frenky World, rolschaatsen en de Beelen Eye: het zit allemaal in je ticket van € 10 per persoon.",
+     "Frenky World is een hele stad op peuterhoogte voor 0 t/m 6 jaar, met supermarkt, bakker en politiebureau. Inbegrepen.",
+     "Rolschaatsen leen je gratis (vanaf maat 32) op de overdekte baan. Buiten als het kan en binnen als het regent.",
+     "Bij je ticket zit een rondje in de Beelen Eye. Eén prijs voor het hele park: € 10 per persoon, geen tijdsloten.",
+     "Geen draaimolens of harde muziek. Kinderen kijken niet toe, maar gaan zelf aan de slag. Van 0 tot 12 jaar."
+    ],
+    "koppen": [
+     "Dit zit er allemaal in",
+     "Frenky World zit bij je ticket",
+     "Rolschaatsen gratis te leen",
+     "Incl. een rondje Beelen Eye",
+     "Alles voor € 10 per persoon"
+    ],
+    "beschrijving": "€ 10 p.p., geen tijdsloten",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/wat-is-er-te-doen"
+  },
+  {
+   "code": "R3",
+   "set": "Terugkomen",
+   "stap": "Terugkomen",
+   "titel": "Jaarkaart € 60",
+   "invalshoek": "Stempelkaart: zes keer € 10 is € 60, vanaf het zevende bezoek speel je gratis, 365 dagen.",
+   "status": "klaar",
+   "beelden": {
+    "feed": "beelden/R3_feed.jpg",
+    "story": "beelden/R3_story.jpg",
+    "reels": "beelden/R3_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Kom zo vaak spelen als je wilt met de jaarkaart: € 60 per persoon, 365 dagen geldig bij Spelen bij Beelen.",
+     "Zes bezoeken van € 10 is € 60. Met de jaarkaart speel je vanaf het zevende bezoek dus gratis.",
+     "Nog niet uitgespeeld? Neem een jaarkaart en kom terug voor de zandbak, Verkeersstad Harvey en Frenky World.",
+     "Buiten als het kan en binnen als het regent. Met een jaarkaart kies je zelf je dagen, een heel jaar lang.",
+     "De jaarkaart is een pasje met foto dat je ophaalt bij de kassa. € 60 per persoon, 365 dagen spelen."
+    ],
+    "koppen": [
+     "Nog niet uitgespeeld?",
+     "Jaarkaart € 60 p.p., 365 dagen",
+     "Vanaf bezoek 7 speel je gratis",
+     "Een heel jaar spelen",
+     "Nog een keer? Neem een jaarkaart"
+    ],
+    "beschrijving": "365 dagen spelen voor € 60",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://tickets.spelenbijbeelen.nl/jaarkaart"
+  }
+ ],
+ "videos": [
+  {
+   "code": "V1",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "Hier spelen ze zelf",
+   "invalshoek": "Kinderen gaan zelf aan de slag: rolschaatsen, sturen, door de wasstraat. Geen draaimolens of achtbanen.",
+   "status": "klaar",
+   "duur": 13,
+   "stem": null,
+   "video": {
+    "45": {
+     "mp4": "video/V1_45.mp4",
+     "poster": "video/V1_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V1_916.mp4",
+     "poster": "video/V1_916.jpg"
+    }
+   },
+   "teksten": {
+    "primair": [
+     "Klimmen, rolschaatsen en zelf skelteren in Rotterdam-Zuid. Bij Spelen bij Beelen kijken kinderen niet toe, ze gaan zelf aan de slag.",
+     "Een speelpark zonder draaimolens, achtbanen of elektrische apparaten. Hier spelen ze zelf: klimmen, graven, rolschaatsen en skelteren.",
+     "Niet kijken hoe iets beweegt, maar zelf bewegen. Dat is Spelen bij Beelen, de speelhaven van Rotterdam. Buiten als het kan en binnen als het regent.",
+     "Op zoek naar een dagje uit waar je kinderen echt spelen? Bij Spelen bij Beelen klimmen, rollen en rijden ze zelf. Geen harde muziek, geen knipperende attracties.",
+     "Spelen hoeft niet ingewikkeld te zijn. Touwbruggen, trampolines, een overdekte rolschaatsbaan en Frenky World voor de kleinsten. € 10 per persoon, geen tijdsloten."
+    ],
+    "koppen": [
+     "Hier spelen ze zelf",
+     "Zelf klimmen, rollen en rijden",
+     "Geen draaimolens, wel zelf spelen",
+     "Speelpark voor 0 tot 12 jaar",
+     "Binnen en buiten spelen in Rotterdam"
+    ],
+    "beschrijving": "€ 10 p.p., geen tijdsloten",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/"
+  },
+  {
+   "code": "V2",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "€ 10 alles-in",
+   "invalshoek": "Eén prijs per persoon, met wat er allemaal in zit: het hele park, Frenky World en een rondje Beelen Eye.",
+   "status": "klaar",
+   "duur": 14,
+   "stem": null,
+   "video": {
+    "45": {
+     "mp4": "video/V2_45.mp4",
+     "poster": "video/V2_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V2_916.mp4",
+     "poster": "video/V2_916.jpg"
+    }
+   },
+   "teksten": {
+    "primair": [
+     "Een hele dag spelen voor € 10 per persoon. Het hele park binnen en buiten, een rondje in de Beelen Eye en Frenky World zitten erin. Geen tijdsloten.",
+     "Eén prijs voor het hele park: € 10 per persoon, voor kinderen van 1 tot 12 en volwassenen. Baby's jonger dan 1 jaar zijn gratis.",
+     "Wat zit er in je ticket van € 10? Zandbak, rolschaatsbaan, Verkeersstad Harvey, speeltuin, trampolines, Frenky World en een rondje in de Beelen Eye.",
+     "Eén prijs voor het hele park, binnen en buiten. Bij Spelen bij Beelen betaal je € 10 per persoon en speel je de hele dag, zonder tijdsloten.",
+     "Koop je tickets online of aan de kassa, het is dezelfde prijs: € 10 per persoon. Toch een andere dag? Je datum wijzigen kan."
+    ],
+    "koppen": [
+     "€ 10 p.p. Alles erin",
+     "Eén prijs voor het hele park",
+     "Incl. rondje Beelen Eye",
+     "Geen tijdsloten, baby's gratis",
+     "Hele dag spelen voor € 10"
+    ],
+    "beschrijving": "Incl. rondje Beelen Eye",
+    "cta": "BUY_TICKETS"
+   },
+   "url": "https://www.spelenbijbeelen.nl/tickets-en-prijzen"
+  },
+  {
+   "code": "V3",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "Frenky World",
+   "invalshoek": "Een hele stad op peuterhoogte, inbegrepen bij je ticket.",
+   "status": "klaar",
+   "duur": 13,
+   "stem": null,
+   "video": {
+    "45": {
+     "mp4": "video/V3_45.mp4",
+     "poster": "video/V3_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V3_916.mp4",
+     "poster": "video/V3_916.jpg"
+    }
+   },
+   "teksten": {
+    "primair": [
+     "Boodschappen doen, pizza bakken en dierenarts spelen. Frenky World is een hele stad op peuterhoogte, voor 0 t/m 6 jaar en inbegrepen bij je ticket.",
+     "Supermarkt, bakker, pizzeria, bloemenwinkel, politiebureau en dierenarts, allemaal op peuterhoogte. Frenky World zit bij je ticket.",
+     "Speelt je kleintje graag winkeltje? In Frenky World staat een hele stad klaar, met ballenbak en klimtoestel. Voor 0 t/m 6 jaar, samen met jou.",
+     "Binnen spelen met je peuter in Rotterdam-Zuid. Frenky World is een rollenspelstad voor 0 t/m 6 jaar, inbegrepen bij je ticket van € 10 per persoon.",
+     "Zelf de boodschappen afrekenen, brood verkopen bij de bakker of agent zijn op het politiebureau. Frenky World bij Spelen bij Beelen, voor 0 t/m 6 jaar."
+    ],
+    "koppen": [
+     "Een hele stad op peuterhoogte",
+     "Frenky World: 0 t/m 6 jaar",
+     "Inbegrepen bij je ticket",
+     "Winkeltje spelen, maar dan echt",
+     "Binnen spelen met je peuter"
+    ],
+    "beschrijving": "Inbegrepen bij je ticket",
+    "cta": "LEARN_MORE"
+   },
+   "url": "https://www.spelenbijbeelen.nl/wat-is-er-te-doen"
+  }
+ ]
+}
