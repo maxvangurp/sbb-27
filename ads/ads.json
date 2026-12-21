@@ -1037,8 +1037,8 @@
    "titel": "Hier spelen ze zelf",
    "invalshoek": "Kinderen gaan zelf aan de slag: rolschaatsen, sturen, door de wasstraat. Geen draaimolens of achtbanen.",
    "status": "klaar",
-   "duur": 13,
-   "stem": null,
+   "duur": 14,
+   "stem": "Hier kijken kinderen niet toe. Ze doen het zelf. Zelf rolschaatsen. Zelf sturen. Zelf door de wasstraat. Geen draaimolens, wel zelf bewegen. Koop je tickets op spelenbijbeelen.nl.",
    "video": {
     "45": {
      "mp4": "video/V1_45.mp4",
@@ -1077,7 +1077,7 @@
    "invalshoek": "Eén prijs per persoon, met wat er allemaal in zit: het hele park, Frenky World en een rondje Beelen Eye.",
    "status": "klaar",
    "duur": 14,
-   "stem": null,
+   "stem": "Tien euro per persoon, en alles zit erin: het hele park, Frenky World, én een rondje in de Beelen Eye. Baby's gratis, en geen tijdsloten. Koop je tickets op spelenbijbeelen.nl.",
    "video": {
     "45": {
      "mp4": "video/V2_45.mp4",
@@ -1115,8 +1115,8 @@
    "titel": "Frenky World",
    "invalshoek": "Een hele stad op peuterhoogte, inbegrepen bij je ticket.",
    "status": "klaar",
-   "duur": 13,
-   "stem": null,
+   "duur": 16,
+   "stem": "Dit is Frenky World: een hele stad op peuterhoogte. Met een supermarkt, bakker, pizzeria, bloemenwinkel, politiebureau, dierenarts en een ballenbak. Gewoon bij je ticket. Koop je tickets op spelenbijbeelen.nl.",
    "video": {
     "45": {
      "mp4": "video/V3_45.mp4",
@@ -1146,6 +1146,41 @@
     "cta": "LEARN_MORE"
    },
    "url": "https://www.spelenbijbeelen.nl/wat-is-er-te-doen"
+  },
+  {
+   "code": "V4",
+   "set": "Werving",
+   "stap": "Zien",
+   "titel": "Kerstvakantie",
+   "invalshoek": "Kerstvakantie? Elke dag open van 19 december t/m 3 januari, ook op maandag en dinsdag. Koud of nat: zandbak, rolschaatsbaan en Verkeersstad Harvey zijn overdekt. Eindkaart met kalender (25 dec en 1 jan dicht) en € 10 p.p. Ook in de set Overwegen.",
+   "status": "klaar",
+   "duur": 15,
+   "stem": "Kerstvakantie? Wij zijn elke dag open. Koud of nat? Je speelt gewoon door: de zandbak, de rolschaatsbaan en Verkeersstad Harvey zijn overdekt. Tien euro per persoon. Koop je tickets op spelenbijbeelen.nl.",
+   "video": {
+    "45": {
+     "mp4": "video/V4_45.mp4",
+     "poster": "video/V4_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V4_916.mp4",
+     "poster": "video/V4_916.jpg"
+    }
+   },
+   "url": "https://www.spelenbijbeelen.nl/kerstvakantie",
+   "teksten": {
+    "primair": [
+     "Kerstvakantie? Wij zijn elke dag open, van zaterdag 19 december tot en met zondag 3 januari. Ook op maandag en dinsdag, op tweede kerstdag en op oudejaarsdag. Alleen op 25 december en 1 januari zijn we dicht.\n\nSpelen bij Beelen, Doklaan 40, Rotterdam-Zuid. Ma t/m za 10:00-17:00, zo 12:30-17:00. € 10 per persoon, baby jonger dan 1 jaar gratis. Koop je tickets online.",
+     "Welke dag past jullie het best? In de kerstvakantie is Spelen bij Beelen elke dag open, ook op maandag en dinsdag.\n\nBinnen en buiten spelen voor kinderen van 0 tot 12 jaar, aan de Maashaven in Rotterdam-Zuid. Geen tijdsloten: kom wanneer het jou uitkomt. Koop je tickets online.",
+     "Tweede kerstdag of oudejaarsdag nog vrij? Dan zijn wij gewoon open.\n\nMa t/m za 10:00-17:00, zo 12:30-17:00, tot en met 3 januari. € 10 per persoon, met een rondje in de Beelen Eye erbij. Koop je tickets online."
+    ],
+    "koppen": [
+     "Kerstvakantie? Elke dag open",
+     "Ook op 2e kerstdag open",
+     "19 dec t/m 3 jan elke dag open"
+    ],
+    "beschrijving": "25 dec en 1 jan dicht",
+    "cta": "BUY_TICKETS"
+   }
   }
  ]
 }
