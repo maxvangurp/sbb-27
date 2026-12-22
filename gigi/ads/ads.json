@@ -1,0 +1,811 @@
+{
+ "_uitleg": "Manifest Gigi's Klim World-advertenties (gigi/advertenties). Gemaakt door scripts/gigi-v2/klantpagina.mjs in max-marketing-os.",
+ "bijgewerkt": "2026-12-22",
+ "concepten": [
+  {
+   "code": "G1A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Hoe hoog durf jij · A",
+   "invalshoek": "De spanning van het klimmen: waterval, netten, touwbrug. Hoe hoog durf jij?",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/klimpark-rotterdam",
+   "beelden": {
+    "feed": "beelden/G1A_feed.jpg",
+    "story": "beelden/G1A_story.jpg",
+    "reels": "beelden/G1A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗛𝗼𝗲 𝗵𝗼𝗼𝗴 𝗱𝘂𝗿𝗳 𝗷𝗶𝗷? 🧗\n\nKlim langs een waterval, klauter door grote netten en zweef aan een touw.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗗𝘂𝗿𝗳 𝗷𝗶𝗷 𝗱𝗲 𝘀𝗽𝗿𝗼𝗻𝗴? 🧗\n\nIn Gigi's Klim World klim je door een stad die door de jungle is overgenomen.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Hoe hoog durf jij?",
+     "Klimmen in een jungle-stad",
+     "Vanaf 130 cm, € 25 p.p."
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G1B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Hoe hoog durf jij · B",
+   "invalshoek": "De spanning van het klimmen: waterval, netten, touwbrug. Hoe hoog durf jij?",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/klimpark-rotterdam",
+   "beelden": {
+    "feed": "beelden/G1B_feed.jpg",
+    "story": "beelden/G1B_story.jpg",
+    "reels": "beelden/G1B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗹𝗶𝗺 𝗹𝗮𝗻𝗴𝘀 𝗱𝗲 𝘄𝗮𝘁𝗲𝗿𝘃𝗮𝗹 🌿\n\nOp de grote junglewand klim je met blokken en grepen langs een waterval.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗞𝗹𝗶𝗺𝗺𝗲𝗻 𝗶𝗻 𝗱𝗲 𝗷𝘂𝗻𝗴𝗹𝗲 🌿\n\nWanden, netten, een touwbrug en een waterval, allemaal binnen.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Klim langs de waterval",
+     "Indoor klimpark Rotterdam",
+     "Vanaf 130 cm, € 25 p.p."
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G1C",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Hoe hoog durf jij · C",
+   "invalshoek": "De spanning van het klimmen: waterval, netten, touwbrug. Hoe hoog durf jij?",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/klimpark-rotterdam",
+   "beelden": {
+    "feed": "beelden/G1C_feed.jpg",
+    "story": "beelden/G1C_story.jpg",
+    "reels": "beelden/G1C_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗝𝗼𝘂𝘄 𝗿𝗼𝘂𝘁𝗲, 𝗷𝗼𝘂𝘄 𝗵𝗼𝗼𝗴𝘁𝗲 🧗\n\nJe kiest zelf waar je begint, welke obstakels je neemt en hoe hoog je klimt.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗞𝗶𝗲𝘀 𝘇𝗲𝗹𝗳 𝗵𝗼𝗲 𝗵𝗼𝗼𝗴 🧗\n\nGeen vast parcours: klimwanden, netten, touwen en bruggen op je eigen niveau.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Kies zelf hoe hoog",
+     "Geen vast parcours",
+     "Vanaf 130 cm, € 25 p.p."
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G2A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Klimmen en spelen · A",
+   "invalshoek": "Eén ticket van € 25: klimmen bij Gigi’s en spelen bij Spelen bij Beelen.",
+   "status": "klaar",
+   "actief": [
+    "1A",
+    "1B"
+   ],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/",
+   "beelden": {
+    "feed": "beelden/G2A_feed.jpg",
+    "story": "beelden/G2A_story.jpg",
+    "reels": "beelden/G2A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗹𝗶𝗺𝗺𝗲𝗻 𝗲𝗻 𝘀𝗽𝗲𝗹𝗲𝗻 𝗺𝗲𝘁 𝟭 𝘁𝗶𝗰𝗸𝗲𝘁 🎟️\n\nBij je klimticket van € 25 zit toegang tot Spelen bij Beelen, direct naast het klimpark.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁𝘀 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝟭 𝘁𝗶𝗰𝗸𝗲𝘁, 𝘁𝘄𝗲𝗲 𝗸𝗲𝗲𝗿 𝗽𝗹𝗲𝘇𝗶𝗲𝗿 🎟️\n\nEerst klimmen bij Gigi's, daarna spelen bij Spelen bij Beelen. Zelfde ticket.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁𝘀 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Klimmen én spelen voor € 25",
+     "Spelen bij Beelen zit erbij",
+     "Eén ticket, hele dag uit"
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G2B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Klimmen en spelen · B",
+   "invalshoek": "Eén ticket van € 25: klimmen bij Gigi’s en spelen bij Spelen bij Beelen.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/",
+   "beelden": {
+    "feed": "beelden/G2B_feed.jpg",
+    "story": "beelden/G2B_story.jpg",
+    "reels": "beelden/G2B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗹𝗶𝗺𝗽𝗮𝗿𝗸 𝗲𝗻 𝘀𝗽𝗲𝗲𝗹𝗽𝗮𝗿𝗸 🎟️\n\nVoor € 25 per persoon klim je bij Gigi's en speel je bij Spelen bij Beelen.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁𝘀 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗘𝗲𝗻 𝗵𝗲𝗹𝗲 𝗱𝗮𝗴 𝘂𝗶𝘁 𝘃𝗼𝗼𝗿 € 𝟮𝟱 🎟️\n\nKlimmen, en daarna de buitenspeeltuin, trampolines en rolschaatsbaan van Spelen bij Beelen.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁𝘀 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Klimpark én speelpark",
+     "€ 25 p.p. alles bij elkaar",
+     "Hele dag uit in Rotterdam-Zuid"
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G2C",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Klimmen en spelen · C",
+   "invalshoek": "Eén ticket van € 25: klimmen bij Gigi’s en spelen bij Spelen bij Beelen.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/",
+   "beelden": {
+    "feed": "beelden/G2C_feed.jpg",
+    "story": "beelden/G2C_story.jpg",
+    "reels": "beelden/G2C_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗚𝗿𝗼𝗼𝘁 𝗸𝗹𝗶𝗺𝘁, 𝗸𝗹𝗲𝗶𝗻 𝘀𝗽𝗲𝗲𝗹𝘁 🧗\n\nVanaf 130 cm klim je bij Gigi's. Kleiner? Die speelt naast de deur bij Spelen bij Beelen, met een eigen ticket van € 10.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁𝘀 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗨𝗶𝘁𝗷𝗲 𝘃𝗼𝗼𝗿 𝗴𝗿𝗼𝘁𝗲 𝗲𝗻 𝗸𝗹𝗲𝗶𝗻𝗲 𝗸𝗶𝗻𝗱𝗲𝗿𝗲𝗻 🧗\n\nDe groten klimmen, de kleintjes spelen bij Spelen bij Beelen. Alles op één terrein.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁𝘀 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Groot klimt, klein speelt",
+     "Alles op één terrein",
+     "Klimmen € 25 incl. speelpark"
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G3A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Binnen klimmen · A",
+   "invalshoek": "Overdekt: regen of kou maakt niet uit.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/indoor-klimmen-rotterdam",
+   "beelden": {
+    "feed": "beelden/G3A_feed.jpg",
+    "story": "beelden/G3A_story.jpg",
+    "reels": "beelden/G3A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗥𝗲𝗴𝗲𝗻𝘁 𝗵𝗲𝘁? 𝗪𝗶𝗷 𝗸𝗹𝗶𝗺𝗺𝗲𝗻 𝗯𝗶𝗻𝗻𝗲𝗻 🌧️\n\nGigi's Klim World is een overdekt klimpark op ZUIDYARD.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗪𝗲𝗲𝗿 𝗼𝗳 𝗴𝗲𝗲𝗻 𝘄𝗲𝗲𝗿 🌧️\n\nBinnen klim je langs gevels, door netten en over een touwbrug.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Regen? Binnen klimmen",
+     "Overdekt klimpark Rotterdam",
+     "Vanaf 130 cm, € 25 p.p."
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G3B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Binnen klimmen · B",
+   "invalshoek": "Overdekt: regen of kou maakt niet uit.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/indoor-klimmen-rotterdam",
+   "beelden": {
+    "feed": "beelden/G3B_feed.jpg",
+    "story": "beelden/G3B_story.jpg",
+    "reels": "beelden/G3B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗕𝗶𝗻𝗻𝗲𝗻 𝗸𝗹𝗶𝗺𝗺𝗲𝗻 𝗶𝗻 𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺 🌧️\n\nDoor netten, langs begroeide gevels en over de touwbrug, helemaal overdekt.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗧𝗲 𝗻𝗮𝘁 𝘃𝗼𝗼𝗿 𝗯𝘂𝗶𝘁𝗲𝗻? 🌧️\n\nIn Gigi's Klim World ga je gewoon omhoog, binnen.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Binnen klimmen",
+     "Indoor klimpark Rotterdam-Zuid",
+     "€ 25 incl. Spelen bij Beelen"
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G4A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Geen ervaring nodig · A",
+   "invalshoek": "Nog nooit geklommen? Gordel om, uitleg erbij, en je klimt.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/over-ons",
+   "beelden": {
+    "feed": "beelden/G4A_feed.jpg",
+    "story": "beelden/G4A_story.jpg",
+    "reels": "beelden/G4A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗡𝗼𝗴 𝗻𝗼𝗼𝗶𝘁 𝗴𝗲𝗸𝗹𝗼𝗺𝗺𝗲𝗻? 🦺\n\nJe krijgt een klimgordel en een medewerker legt het veiligheidssysteem uit.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗚𝗼𝗿𝗱𝗲𝗹 𝗼𝗺, 𝘂𝗶𝘁𝗹𝗲𝗴 𝗲𝗿𝗯𝗶𝗷 🦺\n\nDaarna kies je zelf je route en hoogte, in je eigen tijdslot.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Geen klimervaring nodig",
+     "Gordel om, uitleg erbij",
+     "Vanaf 130 cm, € 25 p.p."
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G4B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Geen ervaring nodig · B",
+   "invalshoek": "Nog nooit geklommen? Gordel om, uitleg erbij, en je klimt.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/over-ons",
+   "beelden": {
+    "feed": "beelden/G4B_feed.jpg",
+    "story": "beelden/G4B_story.jpg",
+    "reels": "beelden/G4B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗚𝗲𝗲𝗻 𝗲𝗿𝘃𝗮𝗿𝗶𝗻𝗴 𝗻𝗼𝗱𝗶𝗴 🦺\n\nJe hoeft geen ervaren klimmer te zijn: je krijgt duidelijke uitleg en klimt op je eigen niveau.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗢𝗼𝗸 𝘃𝗼𝗼𝗿 𝗯𝗲𝗴𝗶𝗻𝗻𝗲𝗿𝘀 🦺\n\nVan eerste stap tot dappere sprong: iedereen doet mee op zijn eigen niveau.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Geen klimervaring nodig",
+     "Ook voor beginners",
+     "Vanaf 130 cm, € 25 p.p."
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G5A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Ouders klimmen mee · A",
+   "invalshoek": "Ouders klimmen mee: iedereen vanaf 130 cm.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/",
+   "beelden": {
+    "feed": "beelden/G5A_feed.jpg",
+    "story": "beelden/G5A_story.jpg",
+    "reels": "beelden/G5A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗹𝗶𝗺 𝗷𝗶𝗷 𝗼𝗼𝗸 𝗺𝗲𝗲? 👨‍👧\n\nVolwassenen klimmen gewoon mee, dus ouders en kinderen gaan samen naar boven.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗢𝘂𝗱𝗲𝗿𝘀 𝗸𝗹𝗶𝗺𝗺𝗲𝗻 𝗺𝗲𝗲 👨‍👧\n\nIedereen vanaf 130 cm kan mee omhoog, ook papa en mama.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Ouders klimmen mee",
+     "Samen naar boven",
+     "Vanaf 130 cm, € 25 p.p."
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G5B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Ouders klimmen mee · B",
+   "invalshoek": "Ouders klimmen mee: iedereen vanaf 130 cm.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/",
+   "beelden": {
+    "feed": "beelden/G5B_feed.jpg",
+    "story": "beelden/G5B_story.jpg",
+    "reels": "beelden/G5B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗦𝗮𝗺𝗲𝗻 𝗻𝗮𝗮𝗿 𝗱𝗲 𝘁𝗼𝗽 👨‍👧\n\nMoedig elkaar aan, of klim gewoon mee.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗞𝗹𝗶𝗺𝗺𝗲𝗻 𝗺𝗲𝘁 𝗵𝗲𝘁 𝗵𝗲𝗹𝗲 𝗴𝗲𝘇𝗶𝗻 👨‍👧\n\nVolwassenen klimmen ook, en de kleintjes spelen naast de deur bij Spelen bij Beelen.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Samen naar de top",
+     "Klim met je kind mee",
+     "€ 25 incl. Spelen bij Beelen"
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G6A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Uitje met tieners · A",
+   "invalshoek": "Voor tieners die te groot zijn voor de speeltuin.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/uitje-met-tieners-rotterdam",
+   "beelden": {
+    "feed": "beelden/G6A_feed.jpg",
+    "story": "beelden/G6A_story.jpg",
+    "reels": "beelden/G6A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗧𝗲 𝗴𝗿𝗼𝗼𝘁 𝘃𝗼𝗼𝗿 𝗱𝗲 𝘀𝗽𝗲𝗲𝗹𝘁𝘂𝗶𝗻? 🧗\n\nGigi's Klim World is een uitdagend overdekt klimpark, ook voor tieners en volwassenen.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗨𝗶𝘁𝗷𝗲 𝗺𝗲𝘁 𝘁𝗶𝗲𝗻𝗲𝗿𝘀 𝗶𝗻 𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺 🧗\n\nNetten, wanden en een touwbrug op hoogte. Wie durft het hoogst?\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Uitje met tieners",
+     "Niet te groot om te klimmen",
+     "Vanaf 130 cm, € 25 p.p."
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G6B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Uitje met tieners · B",
+   "invalshoek": "Voor tieners die te groot zijn voor de speeltuin.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/uitje-met-tieners-rotterdam",
+   "beelden": {
+    "feed": "beelden/G6B_feed.jpg",
+    "story": "beelden/G6B_story.jpg",
+    "reels": "beelden/G6B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗪𝗶𝗲 𝗱𝘂𝗿𝗳𝘁 𝗵𝗲𝘁 𝗵𝗼𝗼𝗴𝘀𝘁? 🧗\n\nKlim met vrienden langs de waterval en door de netten.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗔𝗰𝘁𝗶𝗲𝗳 𝘂𝗶𝘁𝗷𝗲 𝗺𝗲𝘁 𝘁𝗶𝗲𝗻𝗲𝗿𝘀 🧗\n\nUitdagend, overdekt en vanaf 130 cm. Grote groepen zijn welkom.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Wie durft het hoogst?",
+     "Actief uitje met tieners",
+     "Vanaf 130 cm, € 25 p.p."
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G7A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Zo kom je er · A",
+   "invalshoek": "Waar het is en hoe je er komt: ZUIDYARD, metro Maashaven, parkeren.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/bezoek",
+   "beelden": {
+    "feed": "beelden/G7A_feed.jpg",
+    "story": "beelden/G7A_story.jpg",
+    "reels": "beelden/G7A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗭𝗼 𝗸𝗼𝗺 𝗷𝗲 𝗯𝗶𝗷 𝗚𝗶𝗴𝗶'𝘀 📍\n\nDe ingang van Gigi's Klim World ligt op ZUIDYARD, bij de hoofdingang van Spelen bij Beelen.\n\n✅ Doklaan 40, 3081 AD Rotterdam\n✅ Metro Maashaven, of parkeren op het terrein\n✅ Kies online je tijdslot\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗯𝗲𝘇𝗼𝗲𝗸",
+     "𝗢𝗽 𝗭𝗨𝗜𝗗𝗬𝗔𝗥𝗗 𝗮𝗮𝗻 𝗱𝗲 𝗠𝗮𝗮𝘀𝗵𝗮𝘃𝗲𝗻 📍\n\nMet de metro naar Maashaven, met de fiets of met de auto naar Doklaan 40.\n\n✅ Doklaan 40, 3081 AD Rotterdam\n✅ Metro Maashaven, of parkeren op het terrein\n✅ Kies online je tijdslot\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗯𝗲𝘇𝗼𝗲𝗸"
+    ],
+    "koppen": [
+     "Doklaan 40, Rotterdam-Zuid",
+     "Metro Maashaven",
+     "Parkeren op het terrein"
+    ],
+    "beschrijving": "Doklaan 40, Rotterdam-Zuid",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "G7B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Zo kom je er · B",
+   "invalshoek": "Waar het is en hoe je er komt: ZUIDYARD, metro Maashaven, parkeren.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/bezoek",
+   "beelden": {
+    "feed": "beelden/G7B_feed.jpg",
+    "story": "beelden/G7B_story.jpg",
+    "reels": "beelden/G7B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 ⏰\n\nGigi's Klim World werkt met tijdsloten. Kies online je moment.\n\n✅ Doklaan 40, 3081 AD Rotterdam\n✅ Metro Maashaven, of parkeren op het terrein\n✅ Kies online je tijdslot\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗠𝗮𝗮𝗸 𝗲𝗿 𝗲𝗲𝗻 𝗵𝗲𝗹𝗲 𝗱𝗮𝗴 𝘃𝗮𝗻 ⏰\n\nKies je tijdslot en speel daarna verder bij Spelen bij Beelen.\n\n✅ Doklaan 40, 3081 AD Rotterdam\n✅ Metro Maashaven, of parkeren op het terrein\n✅ Kies online je tijdslot\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Kies je tijdslot",
+     "Klimmen met tijdsloten",
+     "€ 25 incl. Spelen bij Beelen"
+    ],
+    "beschrijving": "Doklaan 40, Rotterdam-Zuid",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "K1A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Kerstvakantie · A",
+   "invalshoek": "Kerstvakantie: elke dag open t/m 3 januari, 25 december en 1 januari dicht.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": true,
+   "url": "https://gigisklimworld.nl/bezoek",
+   "beelden": {
+    "feed": "beelden/K1A_feed.jpg",
+    "story": "beelden/K1A_story.jpg",
+    "reels": "beelden/K1A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗲𝗿𝘀𝘁𝘃𝗮𝗸𝗮𝗻𝘁𝗶𝗲? 𝗘𝗹𝗸𝗲 𝗱𝗮𝗴 𝗼𝗽𝗲𝗻 🎄\n\nTot en met 3 januari is Gigi's Klim World elke dag open, behalve op 25 december en 1 januari.\n\n✅ Ma t/m za 10:00-17:00, zo 13:00-17:00\n✅ Dicht op 25 december en 1 januari\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗸𝗹𝗶𝗺𝗱𝗮𝗴",
+     "𝗧𝘄𝗲𝗲𝗱𝗲 𝗸𝗲𝗿𝘀𝘁𝗱𝗮𝗴 𝗻𝗼𝗴 𝘃𝗿𝗶𝗷? 🎄\n\nWij zijn open: ma t/m za 10:00-17:00, zo 13:00-17:00, tot en met 3 januari.\n\n✅ Ma t/m za 10:00-17:00, zo 13:00-17:00\n✅ Dicht op 25 december en 1 januari\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗸𝗹𝗶𝗺𝗱𝗮𝗴"
+    ],
+    "koppen": [
+     "Kerstvakantie: elke dag open",
+     "Open t/m 3 januari",
+     "Ook open op 2e kerstdag"
+    ],
+    "beschrijving": "Elke dag open t/m 3 jan",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "K1B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Kerstvakantie · B",
+   "invalshoek": "Kerstvakantie: elke dag open t/m 3 januari, 25 december en 1 januari dicht.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": true,
+   "url": "https://gigisklimworld.nl/bezoek",
+   "beelden": {
+    "feed": "beelden/K1B_feed.jpg",
+    "story": "beelden/K1B_story.jpg",
+    "reels": "beelden/K1B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗩𝗮𝗸𝗮𝗻𝘁𝗶𝗲? 𝗞𝗼𝗺 𝗸𝗹𝗶𝗺𝗺𝗲𝗻 🎄\n\nIn de kerstvakantie elke dag open, tot en met 3 januari. Dicht op 25 december en 1 januari.\n\n✅ Ma t/m za 10:00-17:00, zo 13:00-17:00\n✅ Dicht op 25 december en 1 januari\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗸𝗹𝗶𝗺𝗱𝗮𝗴",
+     "𝗞𝗲𝗿𝘀𝘁𝘃𝗮𝗸𝗮𝗻𝘁𝗶𝗲 𝗶𝗻 𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺 🎄\n\nKlimmen bij Gigi's en spelen bij Spelen bij Beelen, met één ticket.\n\n✅ Ma t/m za 10:00-17:00, zo 13:00-17:00\n✅ Dicht op 25 december en 1 januari\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗸𝗹𝗶𝗺𝗱𝗮𝗴"
+    ],
+    "koppen": [
+     "Vakantie? Kom klimmen",
+     "Elke dag open t/m 3 januari",
+     "€ 25 incl. Spelen bij Beelen"
+    ],
+    "beschrijving": "Elke dag open t/m 3 jan",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "K1C",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Kerstvakantie · C",
+   "invalshoek": "Kerstvakantie: elke dag open t/m 3 januari, 25 december en 1 januari dicht.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": true,
+   "url": "https://gigisklimworld.nl/bezoek",
+   "beelden": {
+    "feed": "beelden/K1C_feed.jpg",
+    "story": "beelden/K1C_story.jpg",
+    "reels": "beelden/K1C_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗼𝘂𝗱 𝗼𝗳 𝗻𝗮𝘁 𝗯𝘂𝗶𝘁𝗲𝗻? 🎄\n\nBinnen klimmen bij Gigi's Klim World, in de kerstvakantie elke dag open.\n\n✅ Ma t/m za 10:00-17:00, zo 13:00-17:00\n✅ Dicht op 25 december en 1 januari\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗸𝗹𝗶𝗺𝗱𝗮𝗴",
+     "𝗞𝗲𝗿𝘀𝘁𝘃𝗮𝗸𝗮𝗻𝘁𝗶𝗲 𝗯𝗶𝗻𝗻𝗲𝗻 𝗸𝗹𝗶𝗺𝗺𝗲𝗻 🎄\n\nHelemaal overdekt, tot en met 3 januari elke dag open.\n\n✅ Ma t/m za 10:00-17:00, zo 13:00-17:00\n✅ Dicht op 25 december en 1 januari\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗸𝗹𝗶𝗺𝗱𝗮𝗴"
+    ],
+    "koppen": [
+     "Binnen klimmen in de vakantie",
+     "Elke dag open t/m 3 januari",
+     "Vanaf 130 cm, € 25 p.p."
+    ],
+    "beschrijving": "Elke dag open t/m 3 jan",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "R1A",
+   "set": "1B",
+   "stap": "Overwegen en afmaken",
+   "titel": "Je tijdslot staat klaar · A",
+   "invalshoek": "Voor wie al op de site keek of tickets in de winkelwagen had.",
+   "status": "klaar",
+   "actief": [
+    "1B"
+   ],
+   "kerst": false,
+   "url": "https://tickets.gigisklimworld.nl/",
+   "beelden": {
+    "feed": "beelden/R1A_feed.jpg",
+    "story": "beelden/R1A_story.jpg",
+    "reels": "beelden/R1A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗝𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝘀𝘁𝗮𝗮𝘁 𝗸𝗹𝗮𝗮𝗿 🎟️\n\nKies je dag en je moment, en klim met Spelen bij Beelen erbij.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁",
+     "𝗔𝗹 𝗴𝗲𝗸𝗲𝗸𝗲𝗻 𝗯𝗶𝗷 𝗚𝗶𝗴𝗶'𝘀? 🎟️\n\nTickets koop je online. Daarna kies je je tijdslot.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁"
+    ],
+    "koppen": [
+     "Je tijdslot staat klaar",
+     "Kies je dag en moment",
+     "€ 25 incl. Spelen bij Beelen"
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "R1B",
+   "set": "1B",
+   "stap": "Overwegen en afmaken",
+   "titel": "Je tijdslot staat klaar · B",
+   "invalshoek": "Voor wie al op de site keek of tickets in de winkelwagen had.",
+   "status": "klaar",
+   "actief": [
+    "1B"
+   ],
+   "kerst": false,
+   "url": "https://tickets.gigisklimworld.nl/",
+   "beelden": {
+    "feed": "beelden/R1B_feed.jpg",
+    "story": "beelden/R1B_story.jpg",
+    "reels": "beelden/R1B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗼𝗺𝘁 𝗵𝗲𝘁 𝘁𝗼𝗰𝗵 𝗻𝗶𝗲𝘁 𝘂𝗶𝘁? 📅\n\nJe kunt de datum van je ticket wijzigen en op een andere dag komen.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁",
+     "𝗗𝗮𝗴 𝗴𝗲𝗸𝗼𝘇𝗲𝗻, 𝗽𝗹𝗮𝗻𝗻𝗲𝗻 𝘃𝗲𝗿𝗮𝗻𝗱𝗲𝗿𝗱? 📅\n\nGeen probleem: de datum van je ticket is te wijzigen.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁"
+    ],
+    "koppen": [
+     "Datum wijzigen kan",
+     "Kies je dag en moment",
+     "€ 25 incl. Spelen bij Beelen"
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "R2A",
+   "set": "1D",
+   "stap": "Terugkomen",
+   "titel": "Cadeaubon · A",
+   "invalshoek": "Voor wie al kwam: een klimdag cadeau doen.",
+   "status": "klaar",
+   "actief": [
+    "1D"
+   ],
+   "kerst": false,
+   "url": "https://tickets.gigisklimworld.nl/cadeaubon",
+   "beelden": {
+    "feed": "beelden/R2A_feed.jpg",
+    "story": "beelden/R2A_story.jpg",
+    "reels": "beelden/R2A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗚𝗲𝗲𝗳 𝗲𝗲𝗻 𝗸𝗹𝗶𝗺𝗱𝗮𝗴 𝗰𝗮𝗱𝗲𝗮𝘂 🎁\n\nCadeaubon van € 30 of € 60, twee jaar geldig, voor 7 attracties op ZUIDYARD.\n\n✅ Kies € 30 of € 60\n✅ Twee jaar geldig vanaf aankoop\n✅ Voor 7 attracties, ook Gigi's Klim World\n\n👉 𝗕𝗲𝗸𝗶𝗷𝗸 𝗱𝗲 𝗰𝗮𝗱𝗲𝗮𝘂𝗯𝗼𝗻",
+     "𝗪𝗲𝗲𝘁 𝗷𝗲 𝗻𝗼𝗴 𝘄𝗶𝗲 𝗱𝗶𝘁 𝗼𝗼𝗸 𝘄𝗶𝗹? 🎁\n\nGeef een cadeaubon: je krijgt hem meteen als PDF in je mail.\n\n✅ Kies € 30 of € 60\n✅ Twee jaar geldig vanaf aankoop\n✅ Voor 7 attracties, ook Gigi's Klim World\n\n👉 𝗕𝗲𝗸𝗶𝗷𝗸 𝗱𝗲 𝗰𝗮𝗱𝗲𝗮𝘂𝗯𝗼𝗻"
+    ],
+    "koppen": [
+     "Geef een klimdag cadeau",
+     "Cadeaubon € 30 of € 60",
+     "Twee jaar geldig"
+    ],
+    "beschrijving": "Twee jaar geldig",
+    "cta": "LEARN_MORE"
+   }
+  },
+  {
+   "code": "R2B",
+   "set": "1D",
+   "stap": "Terugkomen",
+   "titel": "Cadeaubon · B",
+   "invalshoek": "Voor wie al kwam: een klimdag cadeau doen.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://tickets.gigisklimworld.nl/cadeaubon",
+   "beelden": {
+    "feed": "beelden/R2B_feed.jpg",
+    "story": "beelden/R2B_story.jpg",
+    "reels": "beelden/R2B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗹𝗶𝗺𝗺𝗲𝗻 𝗰𝗮𝗱𝗲𝗮𝘂 𝗱𝗼𝗲𝗻 🎁\n\nMet de cadeaubon kies je zelf: Gigi's Klim World, Spelen bij Beelen, Beelen Eye en meer.\n\n✅ Kies € 30 of € 60\n✅ Twee jaar geldig vanaf aankoop\n✅ Voor 7 attracties, ook Gigi's Klim World\n\n👉 𝗕𝗲𝗸𝗶𝗷𝗸 𝗱𝗲 𝗰𝗮𝗱𝗲𝗮𝘂𝗯𝗼𝗻",
+     "𝗖𝗮𝗱𝗲𝗮𝘂 𝘃𝗼𝗼𝗿 𝘄𝗶𝗲 𝗻𝗼𝗴 𝗻𝗶𝗲𝘁 𝗶𝘀 𝗴𝗲𝘄𝗲𝗲𝘀𝘁 🎁\n\nWat je niet in één keer besteedt, blijft op de cadeaubon staan.\n\n✅ Kies € 30 of € 60\n✅ Twee jaar geldig vanaf aankoop\n✅ Voor 7 attracties, ook Gigi's Klim World\n\n👉 𝗕𝗲𝗸𝗶𝗷𝗸 𝗱𝗲 𝗰𝗮𝗱𝗲𝗮𝘂𝗯𝗼𝗻"
+    ],
+    "koppen": [
+     "Klimmen cadeau doen",
+     "Cadeaubon € 30 of € 60",
+     "Meteen als PDF in je mail"
+    ],
+    "beschrijving": "Twee jaar geldig",
+    "cta": "LEARN_MORE"
+   }
+  }
+ ],
+ "videos": [
+  {
+   "code": "V1",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Hoe hoog durf jij",
+   "invalshoek": "Het klimmen in 15 seconden: waterval, netten en een touw om aan te zweven.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/klimpark-rotterdam",
+   "stem": "Hoe hoog durf jij? Klim langs een waterval, klauter door grote netten en zweef aan een touw. Ook zonder klimervaring, vanaf honderddertig centimeter. Koop je tickets op gigisklimworld.nl.",
+   "video": {
+    "45": {
+     "mp4": "video/V1_45.mp4",
+     "poster": "video/V1_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V1_916.mp4",
+     "poster": "video/V1_916.jpg"
+    }
+   },
+   "teksten": {
+    "primair": [
+     "𝗛𝗼𝗲 𝗵𝗼𝗼𝗴 𝗱𝘂𝗿𝗳 𝗷𝗶𝗷? 🧗\n\nKlim langs een waterval, klauter door grote netten en zweef aan een touw.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝗗𝘂𝗿𝗳 𝗷𝗶𝗷 𝗱𝗲 𝘀𝗽𝗿𝗼𝗻𝗴? 🧗\n\nIn Gigi's Klim World klim je door een stad die door de jungle is overgenomen.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗶𝗲𝘀 𝗷𝗲 𝘁𝗶𝗷𝗱𝘀𝗹𝗼𝘁 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Hoe hoog durf jij?",
+     "Klimmen in een jungle-stad",
+     "Vanaf 130 cm, € 25 p.p."
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "V2",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Klimmen en spelen",
+   "invalshoek": "Klimmen en spelen met één ticket van € 25, in 15 seconden.",
+   "status": "klaar",
+   "actief": [
+    "1A",
+    "1B"
+   ],
+   "kerst": false,
+   "url": "https://gigisklimworld.nl/",
+   "stem": "Klimmen én spelen, met één ticket. Voor vijfentwintig euro per persoon klim je bij Gigi's Klim World, en Spelen bij Beelen zit erbij. Alles overdekt. Kies je tijdslot op gigisklimworld.nl.",
+   "video": {
+    "45": {
+     "mp4": "video/V2_45.mp4",
+     "poster": "video/V2_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V2_916.mp4",
+     "poster": "video/V2_916.jpg"
+    }
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗹𝗶𝗺𝗺𝗲𝗻 𝗲𝗻 𝘀𝗽𝗲𝗹𝗲𝗻 𝗺𝗲𝘁 𝟭 𝘁𝗶𝗰𝗸𝗲𝘁 🎟️\n\nBij je klimticket van € 25 zit toegang tot Spelen bij Beelen, direct naast het klimpark.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁𝘀 𝗼𝗻𝗹𝗶𝗻𝗲",
+     "𝟭 𝘁𝗶𝗰𝗸𝗲𝘁, 𝘁𝘄𝗲𝗲 𝗸𝗲𝗲𝗿 𝗽𝗹𝗲𝘇𝗶𝗲𝗿 🎟️\n\nEerst klimmen bij Gigi's, daarna spelen bij Spelen bij Beelen. Zelfde ticket.\n\n✅ Vanaf 130 cm, ook zonder klimervaring\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n✅ Helemaal overdekt, op ZUIDYARD in Rotterdam-Zuid\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁𝘀 𝗼𝗻𝗹𝗶𝗻𝗲"
+    ],
+    "koppen": [
+     "Klimmen én spelen voor € 25",
+     "Spelen bij Beelen zit erbij",
+     "Eén ticket, hele dag uit"
+    ],
+    "beschrijving": "Vanaf 130 cm, € 25 p.p.",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "V3",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Kerstvakantie: elke dag open",
+   "invalshoek": "Kerstvakantie in 15 seconden: elke dag open t/m 3 januari, binnen klimmen.",
+   "status": "klaar",
+   "actief": [
+    "1A",
+    "1B"
+   ],
+   "kerst": true,
+   "url": "https://gigisklimworld.nl/bezoek",
+   "stem": "Kerstvakantie? Gigi's Klim World is elke dag open, tot en met drie januari. Lekker binnen klimmen, ook als het regent. Vijfentwintig euro, met Spelen bij Beelen erbij. Plan je klimdag op gigisklimworld.nl.",
+   "video": {
+    "45": {
+     "mp4": "video/V3_45.mp4",
+     "poster": "video/V3_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V3_916.mp4",
+     "poster": "video/V3_916.jpg"
+    }
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗲𝗿𝘀𝘁𝘃𝗮𝗸𝗮𝗻𝘁𝗶𝗲? 𝗘𝗹𝗸𝗲 𝗱𝗮𝗴 𝗼𝗽𝗲𝗻 🎄\n\nTot en met 3 januari is Gigi's Klim World elke dag open, behalve op 25 december en 1 januari.\n\n✅ Ma t/m za 10:00-17:00, zo 13:00-17:00\n✅ Dicht op 25 december en 1 januari\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗸𝗹𝗶𝗺𝗱𝗮𝗴",
+     "𝗧𝘄𝗲𝗲𝗱𝗲 𝗸𝗲𝗿𝘀𝘁𝗱𝗮𝗴 𝗻𝗼𝗴 𝘃𝗿𝗶𝗷? 🎄\n\nWij zijn open: ma t/m za 10:00-17:00, zo 13:00-17:00, tot en met 3 januari.\n\n✅ Ma t/m za 10:00-17:00, zo 13:00-17:00\n✅ Dicht op 25 december en 1 januari\n✅ € 25 p.p., Spelen bij Beelen zit erbij\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗸𝗹𝗶𝗺𝗱𝗮𝗴"
+    ],
+    "koppen": [
+     "Kerstvakantie: elke dag open",
+     "Open t/m 3 januari",
+     "Ook open op 2e kerstdag"
+    ],
+    "beschrijving": "Elke dag open t/m 3 jan",
+    "cta": "BUY_TICKETS"
+   }
+  }
+ ]
+}
