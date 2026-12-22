@@ -1,0 +1,39 @@
+/* Miniworld Rotterdam · klantpagina strategie 2027 (Aizy, 22 dec 2026). Laadt na ../stijl.css en zet de huisstijl van miniworldrotterdam.com eroverheen: Syne + Chivo, groen en geel. */
+@font-face{font-family:Syne;src:url(fonts/syne-latin-normal-400-800.woff2) format('woff2');font-weight:400 800;font-display:swap}
+@font-face{font-family:Syne;src:url(fonts/syne-latin-ext-normal-400-800.woff2) format('woff2');font-weight:400 800;unicode-range:U+0100-02BA;font-display:swap}
+@font-face{font-family:Chivo;src:url(fonts/chivo-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Chivo;src:url(fonts/chivo-latin-ext-wght-normal.woff2) format('woff2');font-weight:100 900;unicode-range:U+0100-02BA;font-display:swap}
+/* De SBB-stijl noemt Londrina (koppen) en IS (tekst): hier wijzen die naar Syne en Chivo */
+@font-face{font-family:Londrina;src:url(fonts/syne-latin-normal-400-800.woff2) format('woff2');font-weight:400 800;font-display:swap}
+@font-face{font-family:IS;src:url(fonts/chivo-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:ISerif;src:url(fonts/syne-latin-normal-400-800.woff2) format('woff2');font-weight:400 800;font-display:swap}
+:root{--p:#032318;--p2:#2C533B;--creme:#F3F7EF;--zand:#F5E8D6;--blauw:#9CCFEE;--terra:#F28C64;--groen:#28764D;--licht:#BFE6C9;--geel:#FFC917;--zacht:#4d5f55;--roze:#F4AFC0;--lila:#6E5BD0;
+ --g:#032318;--c:#F3F7EF;--goud:#FFC917;--m:#F5E8D6;--r:#F28C64}
+body{font-family:Chivo,system-ui,sans-serif}
+h1,h2,h3,.kop,.kn,.kern b,.cijfer .groot,.trap .bar,.trap .wat b,.halte h3,.halte .stip,.halte .budget b,.merkbalk b,.boom .top b,.boom .tak b,.nodiglijst h3,.nodiglijst>div::before,.regel b,.menu nav a,.menu nav span,.filters button,.tel figcaption,.ph b,.ph span,.fotostapel .sticker,.kernzin,.niet span,.bewijs .nr,.fb-knop,.serif{font-family:Syne,Chivo,sans-serif!important;font-weight:800!important;font-style:normal!important;letter-spacing:-.015em}
+h1{font-size:clamp(40px,6vw,84px)}
+h2{font-size:clamp(30px,3.8vw,50px)}
+h3{font-size:clamp(22px,2vw,27px)}
+.menu nav a,.menu nav span,.filters button,.kn{font-size:16px!important}
+.menu .logo img{height:30px}
+.hero h1 .serif{font-size:.5em;color:var(--geel)}
+.kernzin .serif{color:var(--groen)}
+.halte .vraag{font-family:Chivo,sans-serif;font-style:italic;color:var(--groen)}
+.ico{background:var(--licht)}
+.halte:nth-child(2) .stip{background:var(--blauw);color:var(--p)}
+.halte:nth-child(3) .stip{background:var(--terra);color:var(--p)}
+.halte:nth-child(4) .stip{background:var(--groen)}
+.trap .bar{background:var(--p2)}.trap.t2 .bar{background:var(--groen)}.trap.t3 .bar{background:var(--geel);color:var(--p)}
+.band.zand{background:var(--zand)}
+.band.licht{background:var(--licht)}
+.st.ok{background:#d9efe0;color:#1d5b38}
+.band.donker .st.ok{background:rgba(191,230,201,.2);color:var(--licht)}
+.fotostapel .sticker{width:140px;height:140px;font-size:30px}
+.punt{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--geel);margin-right:6px;vertical-align:middle}
+.mwlink{opacity:.7;border-style:dashed!important}
+.kern b{font-size:clamp(20px,1.9vw,28px)!important;white-space:normal}
+.menu nav a,.menu nav span{font-size:14px!important;padding:8px 12px 7px}
+.kernzin{font-size:clamp(54px,8.5vw,120px)}
+.kernzin .serif{font-size:.36em;line-height:1.15}
+.cijfer .groot{font-size:clamp(46px,5vw,64px)}
+.ad h3{font-size:clamp(24px,2.2vw,30px)!important}

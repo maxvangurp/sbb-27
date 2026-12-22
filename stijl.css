@@ -213,3 +213,5 @@ footer img{height:34px}
 /* Feedbackblok binnen een kaart */
 [data-item]>.fb-blok{margin-top:6px}
 .fb-blok .fb-knop{margin-right:6px}
+
+.menu nav a.merk{border-style:dashed}

@@ -1,0 +1,655 @@
+{
+ "_uitleg": "Manifest Miniworld-advertenties (mw/advertenties). Gemaakt door scripts/mw-v2/klantpagina.mjs in max-marketing-os.",
+ "bijgewerkt": "2026-12-22",
+ "concepten": [
+  {
+   "code": "K1A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Kerstvakantie · Lichtjes",
+   "invalshoek": "Kerstvakantie: alle lichtjes aan, elke dag open t/m 3 januari.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": true,
+   "url": "https://miniworldrotterdam.com/bezoek",
+   "beelden": {
+    "feed": "beelden/K1A_feed.jpg",
+    "story": "beelden/K1A_story.jpg",
+    "reels": "beelden/K1A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Kerstvakantie: Miniworld is elke dag open tot en met 3 januari. Alleen 25 december en 1 januari dicht. Rotterdam in het klein, met alle lichtjes aan. Koop je tickets online.",
+     "Elke 24 minuten valt de nacht en gaan de lichtjes aan. Een warm binnenuitje in de kerstvakantie, € 10 per persoon. Koop je tickets online.",
+     "Vakantie en buiten koud? Kom binnen kijken naar treinen, schepen en 27.000 minibewoners. Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "Ook open op tweede kerstdag. In de kerstvakantie elke dag open, op zondag vanaf 13 uur. Baby's tot 1 jaar gratis. Koop je tickets online.",
+     "Dagje uit in de kerstvakantie voor het hele gezin, binnen en droog. Vlak naast Rotterdam Centraal. Koop je tickets online."
+    ],
+    "koppen": [
+     "Kerstvakantie: elke dag open",
+     "Alle lichtjes aan",
+     "Ook open op tweede kerstdag",
+     "€ 10 voor kind en volwassene",
+     "Binnenuitje naast Centraal"
+    ],
+    "beschrijving": "Elke dag open t/m 3 jan",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "K1B",
+   "set": "1D",
+   "stap": "Terugkomen",
+   "titel": "Kerstvakantie · Kom binnen kijken",
+   "invalshoek": "Kerstvakantie: kom binnen kijken, alleen 25 december en 1 januari dicht.",
+   "status": "klaar",
+   "actief": [
+    "1D"
+   ],
+   "kerst": true,
+   "url": "https://miniworldrotterdam.com/bezoek",
+   "beelden": {
+    "feed": "beelden/K1B_feed.jpg",
+    "story": "beelden/K1B_story.jpg",
+    "reels": "beelden/K1B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Kerstvakantie? Kom binnen kijken. Miniworld is elke dag open tot en met 3 januari, alleen 25 december en 1 januari dicht. Koop je tickets online.",
+     "Iets leuks voor de vakantie dat niet buiten is. Treinen, schepen en een stad die elke 24 minuten oplicht. € 10 per persoon. Koop je tickets online.",
+     "Kinderen zoeken tussen 27.000 minibewoners, met de speurtocht voor 4 tot 12 jaar. Elke dag open in de kerstvakantie. Koop je tickets online.",
+     "Warm en droog naar een dagje uit, Weena 745, op 350 meter van Rotterdam Centraal. Baby's tot 1 jaar gratis. Koop je tickets online.",
+     "Nog niets gepland voor de vakantie? Reken op anderhalf uur kijken in de grootste overdekte miniatuurwereld van de Benelux. Koop je tickets online."
+    ],
+    "koppen": [
+     "Kerstvakantie? Kom binnen kijken",
+     "Elke dag open t/m 3 januari",
+     "Warm en droog uitje",
+     "€ 10 voor kind en volwassene",
+     "Binnenuitje naast Centraal"
+    ],
+    "beschrijving": "Elke dag open t/m 3 jan",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M1A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Rotterdam, 87 keer kleiner · Centraal Station",
+   "invalshoek": "Rotterdam 87 keer kleiner, met Rotterdam Centraal als herkenningspunt.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/miniatuurwereld",
+   "beelden": {
+    "feed": "beelden/M1A_feed.jpg",
+    "story": "beelden/M1A_story.jpg",
+    "reels": "beelden/M1A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Ooit Rotterdam van bovenaf gezien? In Miniworld zie je de stad 87 keer kleiner, met treinen, schepen en 27.000 minibewoners. Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "Rotterdam Centraal, de Erasmusbrug, de haven en de kubuswoningen. Allemaal in het klein, binnen op 650 m². Een uitje voor kinderen en volwassenen, € 10 per persoon. Koop je tickets online.",
+     "Een hele stad op schaal 1:87. Kinderen zoeken de minibewoners, volwassenen herkennen elke straat. Open woensdag tot en met zondag, in de schoolvakanties elke dag. Koop je tickets online.",
+     "Binnenuitje in Rotterdam: de grootste overdekte miniatuurwereld van de Benelux. € 10 per persoon, baby's tot 1 jaar gratis. Koop je tickets online.",
+     "Wat zie je als Rotterdam 87 keer kleiner is? Treinen die rijden, schepen in de haven en elke 24 minuten de nacht. Vlak naast Rotterdam Centraal. Koop je tickets online."
+    ],
+    "koppen": [
+     "Rotterdam, 87 keer kleiner",
+     "Een hele stad op 650 m²",
+     "Binnenuitje naast Centraal",
+     "€ 10 voor kind en volwassene",
+     "27.000 minibewoners zoeken"
+    ],
+    "beschrijving": "Binnen, naast Centraal",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M1B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Rotterdam, 87 keer kleiner · Haven en Maas",
+   "invalshoek": "Rotterdam 87 keer kleiner, met de haven en de Maas.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/miniatuurwereld",
+   "beelden": {
+    "feed": "beelden/M1B_feed.jpg",
+    "story": "beelden/M1B_story.jpg",
+    "reels": "beelden/M1B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Een hele wereld, maar dan klein. Van de haven tot de Erasmusbrug, met 27.000 minibewoners op 650 m². Binnen, naast Rotterdam Centraal. Koop je tickets online.",
+     "De grootste overdekte miniatuurhaven van Europa staat in Rotterdam. Kranen, containerschepen en treinen die echt rijden. € 10 per persoon. Koop je tickets online.",
+     "Kust en polder, de haven, Rotterdam-centrum en zelfs een stukje Groot-Brittannië. Vijf werelden, één binnenuitje. Reken op anderhalf uur kijken. Koop je tickets online.",
+     "Kinderen kijken hun ogen uit, volwassenen ook. Miniworld Rotterdam: Rotterdam op schaal 1:87, Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "Dagje uit voor het hele gezin, binnen en droog. € 10 per persoon, baby's tot 1 jaar gratis. Open woensdag tot en met zondag. Koop je tickets online."
+    ],
+    "koppen": [
+     "Een hele wereld, maar dan klein",
+     "Van de haven tot de Erasmusbrug",
+     "Grootste miniatuurhaven van Europa",
+     "€ 10 voor kind en volwassene",
+     "Binnenuitje naast Centraal"
+    ],
+    "beschrijving": "Binnen, naast Centraal",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M1C",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Rotterdam, 87 keer kleiner · Drieluik",
+   "invalshoek": "Drie beelden naast elkaar: treinen, haven, vuurtoren.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/miniatuurwereld",
+   "beelden": {
+    "feed": "beelden/M1C_feed.jpg",
+    "story": "beelden/M1C_story.jpg",
+    "reels": "beelden/M1C_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Een hele wereld op 650 m². Treinen, een haven met kranen, een vuurtoren aan de kust en 27.000 minibewoners. Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "De grootste overdekte miniatuurwereld van de Benelux staat naast Rotterdam Centraal. Kinderen en volwassenen betalen hetzelfde: € 10. Koop je tickets online.",
+     "Kubuswoningen, containerschepen en een kustdorp met vuurtoren. Alles in het klein, alles binnen. Reken op anderhalf uur kijken. Koop je tickets online.",
+     "Zoek de vuurtoren, tel de treinen en wacht tot het nacht wordt. Een binnenuitje voor het hele gezin, open woensdag tot en met zondag. Koop je tickets online.",
+     "Regen of kou maakt hier niet uit. Miniworld Rotterdam: € 10 per persoon, baby's tot 1 jaar gratis, naast Rotterdam Centraal. Koop je tickets online."
+    ],
+    "koppen": [
+     "Een hele wereld op 650 m²",
+     "Treinen, haven en vuurtoren",
+     "Binnenuitje naast Centraal",
+     "€ 10 voor kind en volwassene",
+     "Grootste van de Benelux"
+    ],
+    "beschrijving": "Binnen, naast Centraal",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M2A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Elke 24 minuten valt de nacht · Nacht",
+   "invalshoek": "Elke 24 minuten valt de nacht: de lichtjes gaan aan.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/miniatuurwereld",
+   "beelden": {
+    "feed": "beelden/M2A_feed.jpg",
+    "story": "beelden/M2A_story.jpg",
+    "reels": "beelden/M2A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Wist je dit? In Miniworld valt elke 24 minuten de nacht. Dan gaan overal de lichtjes aan: in de huizen, op de brug en bij de haven. Koop je tickets online.",
+     "Dag, avond, nacht en weer ochtend, binnen 24 minuten. Blijf even staan en zie Rotterdam in het klein oplichten. € 10 per persoon. Koop je tickets online.",
+     "Kinderen wachten op het moment dat het donker wordt. Dan rijden de treinen met licht en branden de ramen in de stad. Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "Een binnenuitje met dag en nacht. 27.000 minibewoners, treinen, schepen en elke 24 minuten een sterrenhemel. Open woensdag tot en met zondag. Koop je tickets online.",
+     "Petrochemie bij nacht, de Erasmusbrug in het licht en een verlichte haven. Allemaal op schaal 1:87, naast Rotterdam Centraal. Koop je tickets online."
+    ],
+    "koppen": [
+     "Elke 24 minuten wordt het nacht",
+     "Rotterdam in het klein, bij nacht",
+     "Binnenuitje naast Centraal",
+     "€ 10 voor kind en volwassene",
+     "Wacht tot de lichtjes aangaan"
+    ],
+    "beschrijving": "Binnen, naast Centraal",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M2B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Elke 24 minuten valt de nacht · Dag en nacht",
+   "invalshoek": "Dag en nacht naast elkaar.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/miniatuurwereld",
+   "beelden": {
+    "feed": "beelden/M2B_feed.jpg",
+    "story": "beelden/M2B_story.jpg",
+    "reels": "beelden/M2B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Zelfde plek, 24 minuten later. In Miniworld valt steeds de nacht en gaan de lichtjes aan. Rotterdam in het klein, Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "Overdag zie je de treinen en de haven, 's nachts de verlichte ramen. Bij Miniworld krijg je allebei, elke 24 minuten opnieuw. Koop je tickets online.",
+     "Een uitje dat steeds verandert: dag, nacht en weer dag. Kinderen en volwassenen betalen hetzelfde, € 10 per persoon. Koop je tickets online.",
+     "Binnen, warm en droog, en toch een sterrenhemel. Miniworld Rotterdam is open woensdag tot en met zondag, in de schoolvakanties elke dag. Koop je tickets online.",
+     "Wie ziet als eerste welke lampjes aangaan? 27.000 minibewoners, treinen en schepen, bij dag en bij nacht. Koop je tickets online."
+    ],
+    "koppen": [
+     "Dag en nacht in 24 minuten",
+     "Zie de lichtjes aangaan",
+     "Binnenuitje naast Centraal",
+     "€ 10 voor kind en volwassene",
+     "Rotterdam in het klein"
+    ],
+    "beschrijving": "Binnen, naast Centraal",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M3A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Zoeken en wijzen · Wie ziet er het meest",
+   "invalshoek": "Zoeken en wijzen: 27.000 minibewoners, met de speurtocht voor 4 tot 12 jaar.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/museum-met-kinderen-rotterdam",
+   "beelden": {
+    "feed": "beelden/M3A_feed.jpg",
+    "story": "beelden/M3A_story.jpg",
+    "reels": "beelden/M3A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Wie ziet er het meest? Tussen 27.000 minibewoners valt altijd iets te ontdekken. Met de speurtocht voor 4 tot 12 jaar, te koop bij de entreebalie. Koop je tickets online.",
+     "\"Kijk, daar rijdt de trein.\" Bij Miniworld wijzen kinderen de hele tijd. Treinen, schepen, een vuurtoren en een stad die 's nachts oplicht. Koop je tickets online.",
+     "Een museum met kinderen dat niet saai is. Alles beweegt, alles is klein en overal is iets te zoeken. € 10 per persoon, baby's tot 1 jaar gratis. Koop je tickets online.",
+     "Speurtocht door Rotterdam in het klein: voor 4 tot 12 jaar, € 2 bij de entreebalie. Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "Binnenuitje voor kinderen die van zoeken houden. Open woensdag tot en met zondag, in de schoolvakanties elke dag. Koop je tickets online."
+    ],
+    "koppen": [
+     "Wie ziet er het meest?",
+     "Speurtocht voor 4 tot 12 jaar",
+     "27.000 minibewoners zoeken",
+     "€ 10 voor kind en volwassene",
+     "Binnenuitje naast Centraal"
+    ],
+    "beschrijving": "Speurtocht 4 tot 12 jaar",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M3B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Zoeken en wijzen · Ogen uit",
+   "invalshoek": "Kinderen kijken hun ogen uit: alles beweegt, alles is klein.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/museum-met-kinderen-rotterdam",
+   "beelden": {
+    "feed": "beelden/M3B_feed.jpg",
+    "story": "beelden/M3B_story.jpg",
+    "reels": "beelden/M3B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Ogen groot, neus tegen het glas. Molens, treinen, schepen en een vuurtoren: bij Miniworld kijken kinderen hun ogen uit. Koop je tickets online.",
+     "Alles beweegt en alles is klein. Een binnenuitje voor kinderen en volwassenen, op 650 m² naast Rotterdam Centraal. € 10 per persoon. Koop je tickets online.",
+     "Kust en polder met molens, de haven met kranen en Rotterdam met de kubuswoningen. Kinderen vinden steeds iets nieuws. Koop je tickets online.",
+     "Dagje uit met kinderen, binnen en droog. Reken op anderhalf uur kijken, zoeken en wijzen. Baby's tot 1 jaar gratis. Koop je tickets online.",
+     "De grootste overdekte miniatuurwereld van de Benelux, Weena 745, op 350 meter van Rotterdam Centraal. Open woensdag tot en met zondag. Koop je tickets online."
+    ],
+    "koppen": [
+     "Hier kijken ze hun ogen uit",
+     "Molens, treinen en schepen",
+     "Binnenuitje naast Centraal",
+     "€ 10 voor kind en volwassene",
+     "Alles beweegt, alles is klein"
+    ],
+    "beschrijving": "Binnen, naast Centraal",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M4A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Binnenuitje voor het gezin · Regen",
+   "invalshoek": "Een binnenuitje voor het hele gezin, warm en droog.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/binnen-uitje-rotterdam",
+   "beelden": {
+    "feed": "beelden/M4A_feed.jpg",
+    "story": "beelden/M4A_story.jpg",
+    "reels": "beelden/M4A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Regen? Geen probleem. Miniworld Rotterdam is een binnenuitje voor het hele gezin: Rotterdam in het klein, met treinen, schepen en 27.000 minibewoners. Koop je tickets online.",
+     "Warm en droog, zonder drempels, met een lift. Reken op anderhalf uur kijken. Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "Binnenuitje in Rotterdam voor kinderen, ouders en grootouders. Iedereen betaalt hetzelfde: € 10 per persoon. Baby's tot 1 jaar gratis. Koop je tickets online.",
+     "Weer te koud voor de speeltuin? Kom binnen kijken naar een hele wereld op schaal 1:87. Open woensdag tot en met zondag, in de schoolvakanties elke dag. Koop je tickets online.",
+     "Met de trein naar Rotterdam Centraal en 350 meter lopen. Of parkeer in P2 van het Groot Handelsgebouw, direct onder de attractie. Koop je tickets online."
+    ],
+    "koppen": [
+     "Binnenuitje voor het hele gezin",
+     "Regen? Geen probleem",
+     "Warm, droog en naast Centraal",
+     "€ 10 voor kind en volwassene",
+     "Reken op anderhalf uur"
+    ],
+    "beschrijving": "Binnen, naast Centraal",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M4B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Binnenuitje voor het gezin · Iedereen kijkt mee",
+   "invalshoek": "Iedereen kijkt mee: opa, oma, ouders en kinderen.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/binnen-uitje-rotterdam",
+   "beelden": {
+    "feed": "beelden/M4B_feed.jpg",
+    "story": "beelden/M4B_story.jpg",
+    "reels": "beelden/M4B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Iets leuks met de kinderen? Bij Miniworld kijkt iedereen mee: opa, oma, ouders en kinderen. Rotterdam in het klein, binnen op 650 m². Koop je tickets online.",
+     "Kinderen zoeken de treinen, volwassenen herkennen de stad. Eén uitje voor drie generaties, € 10 per persoon. Koop je tickets online.",
+     "Zonder drempels en met een lift: Miniworld is goed te doen met kinderwagen of rolstoel. Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "Dagje uit met het hele gezin, binnen en droog. Open woensdag tot en met zondag, in de schoolvakanties elke dag. Baby's tot 1 jaar gratis. Koop je tickets online.",
+     "De grootste overdekte miniatuurwereld van de Benelux, vlak naast Rotterdam Centraal. Reken op anderhalf uur kijken. Koop je tickets online."
+    ],
+    "koppen": [
+     "Iedereen kijkt mee",
+     "Uitje voor het hele gezin",
+     "Zonder drempels, met lift",
+     "€ 10 voor kind en volwassene",
+     "Binnenuitje naast Centraal"
+    ],
+    "beschrijving": "Binnen, naast Centraal",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M6A",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Nu nog aan de Weena · Centraal",
+   "invalshoek": "Nu nog aan de Weena, naast Rotterdam Centraal.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/bereikbaarheid",
+   "beelden": {
+    "feed": "beelden/M6A_feed.jpg",
+    "story": "beelden/M6A_story.jpg",
+    "reels": "beelden/M6A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Nu nog aan de Weena, naast Rotterdam Centraal. Met de trein sta je er binnen 5 minuten lopen. Miniworld is hier open tot en met 30 maart. Koop je tickets online.",
+     "Parkeren direct onder de attractie, in P2 van het Groot Handelsgebouw. Of kom met de trein: 350 meter lopen van Rotterdam Centraal. Koop je tickets online.",
+     "Rotterdam in het klein, vlak naast het echte Centraal Station. € 10 per persoon, baby's tot 1 jaar gratis. Open woensdag tot en met zondag. Koop je tickets online.",
+     "Tot en met 30 maart vind je Miniworld aan de Weena. Daarna verhuist de miniatuurwereld naar ZUIDYARD. Kom kijken nu het nog naast Centraal kan. Koop je tickets online.",
+     "Treinen, schepen en 27.000 minibewoners, op 350 meter van Rotterdam Centraal. Een binnenuitje voor het hele gezin. Koop je tickets online."
+    ],
+    "koppen": [
+     "Nu nog aan de Weena",
+     "Naast Rotterdam Centraal",
+     "Nog tot en met 30 maart",
+     "Parkeren direct eronder",
+     "€ 10 voor kind en volwassene"
+    ],
+    "beschrijving": "Nog t/m 30 maart",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M6B",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Nu nog aan de Weena · Stap uit op Centraal",
+   "invalshoek": "Stap uit op Centraal, stap binnen in het klein.",
+   "status": "klaar",
+   "actief": [],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/bereikbaarheid",
+   "beelden": {
+    "feed": "beelden/M6B_feed.jpg",
+    "story": "beelden/M6B_story.jpg",
+    "reels": "beelden/M6B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Stap uit op Centraal, stap binnen in het klein. Miniworld zit op 350 meter van Rotterdam Centraal, nog tot en met 30 maart aan de Weena. Koop je tickets online.",
+     "Met de trein naar een dagje uit, zonder overstap. Weena 745, naast het Groot Handelsgebouw. € 10 per persoon. Koop je tickets online.",
+     "Kubuswoningen, de Erasmusbrug en treinen die echt rijden. Rotterdam op schaal 1:87, vlak naast het echte station. Koop je tickets online.",
+     "Nog tot en met 30 maart aan de Weena. Open woensdag tot en met zondag, in de schoolvakanties elke dag. Baby's tot 1 jaar gratis. Koop je tickets online.",
+     "Binnenuitje in hartje Rotterdam: de grootste overdekte miniatuurwereld van de Benelux. Reken op anderhalf uur kijken. Koop je tickets online."
+    ],
+    "koppen": [
+     "Stap uit op Centraal",
+     "350 meter van Centraal",
+     "Nog tot en met 30 maart",
+     "€ 10 voor kind en volwassene",
+     "Binnenuitje in hartje Rotterdam"
+    ],
+    "beschrijving": "Nog t/m 30 maart",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "M5A",
+   "set": "1B",
+   "stap": "Overwegen en afmaken",
+   "titel": "€ 10 voor kind en volwassene · Ticket",
+   "invalshoek": "Eén prijs voor iedereen: € 10 voor kind en volwassene.",
+   "status": "klaar",
+   "actief": [
+    "1B"
+   ],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/bezoek",
+   "beelden": {
+    "feed": "beelden/M5A_feed.jpg",
+    "story": "beelden/M5A_story.jpg",
+    "reels": "beelden/M5A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Iedereen dezelfde prijs: € 10 per persoon, voor kinderen en volwassenen. Baby's tot 1 jaar gratis. Rotterdam in het klein, Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "Een binnenuitje voor € 10 per persoon. Treinen, schepen, 27.000 minibewoners en elke 24 minuten de nacht. Koop je tickets online.",
+     "Plannen veranderen? De datum van je ticket kun je wijzigen. € 10 per persoon, open woensdag tot en met zondag. Koop je tickets online.",
+     "Gezin van vier? Dat is € 40 voor de grootste overdekte miniatuurwereld van de Benelux. Baby's tot 1 jaar gratis. Koop je tickets online.",
+     "€ 10 per persoon zolang Miniworld aan de Weena zit. Vlak naast Rotterdam Centraal, binnen en droog. Koop je tickets online."
+    ],
+    "koppen": [
+     "€ 10 voor kind en volwassene",
+     "Iedereen dezelfde prijs",
+     "Baby tot 1 jaar gratis",
+     "Datum wijzigen kan",
+     "Binnenuitje naast Centraal"
+    ],
+    "beschrijving": "Baby tot 1 jaar gratis",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "R1A",
+   "set": "1B",
+   "stap": "Overwegen en afmaken",
+   "titel": "Afmaken · Tickets staan klaar",
+   "invalshoek": "Voor wie tickets in de winkelwagen had en niet afrekende.",
+   "status": "klaar",
+   "actief": [
+    "1B"
+   ],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/bezoek",
+   "beelden": {
+    "feed": "beelden/R1A_feed.jpg",
+    "story": "beelden/R1A_story.jpg",
+    "reels": "beelden/R1A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Je tickets staan nog klaar. € 10 per persoon, baby's tot 1 jaar gratis, en de datum kun je later nog wijzigen. Koop je tickets online.",
+     "Nog even twijfelen over de dag? Geen probleem: de datum van je ticket kun je wijzigen. Open woensdag tot en met zondag, in de schoolvakanties elke dag. Koop je tickets online.",
+     "Bijna klaar voor je dagje Miniworld. Weena 745, op 350 meter van Rotterdam Centraal, met parkeren direct onder de attractie. Koop je tickets online.",
+     "Reken op anderhalf uur kijken naar treinen, schepen en 27.000 minibewoners. Kinderen en volwassenen betalen hetzelfde. Koop je tickets online.",
+     "Nog tot en met 30 maart aan de Weena, naast Rotterdam Centraal. Maak je tickets af en kies je dag. Koop je tickets online."
+    ],
+    "koppen": [
+     "Je tickets staan nog klaar",
+     "Datum wijzigen kan",
+     "€ 10 voor kind en volwassene",
+     "Baby tot 1 jaar gratis",
+     "Nog t/m 30 maart aan de Weena"
+    ],
+    "beschrijving": "Datum wijzigen kan",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "R2A",
+   "set": "1D",
+   "stap": "Terugkomen",
+   "titel": "Terugkomen · Nog niet alles gezien",
+   "invalshoek": "Voor wie al kwam: nog niet alles gezien.",
+   "status": "klaar",
+   "actief": [
+    "1D"
+   ],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/miniatuurwereld",
+   "beelden": {
+    "feed": "beelden/R2A_feed.jpg",
+    "story": "beelden/R2A_story.jpg",
+    "reels": "beelden/R2A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "Al eens geweest? Kijk nog eens goed. Tussen 27.000 minibewoners zie je elke keer iets anders, en elke 24 minuten valt de nacht. Koop je tickets online.",
+     "Nog tot en met 30 maart aan de Weena, naast Rotterdam Centraal. Daarna verhuist Miniworld naar ZUIDYARD. Koop je tickets online.",
+     "Deze keer met de speurtocht? Voor kinderen van 4 tot 12 jaar, te koop bij de entreebalie. € 10 per persoon entree. Koop je tickets online.",
+     "De haven bij nacht, het rangeerterrein en het kustdorp met de vuurtoren. Wat heb je de vorige keer gemist? Koop je tickets online.",
+     "In de schoolvakanties elke dag open, verder woensdag tot en met zondag. Baby's tot 1 jaar gratis. Koop je tickets online."
+    ],
+    "koppen": [
+     "Nog niet alles gezien",
+     "Kijk nog eens goed",
+     "Nog t/m 30 maart aan de Weena",
+     "Speurtocht voor 4 tot 12 jaar",
+     "€ 10 voor kind en volwassene"
+    ],
+    "beschrijving": "Speurtocht 4 tot 12 jaar",
+    "cta": "BUY_TICKETS"
+   }
+  }
+ ],
+ "videos": [
+  {
+   "code": "V1",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Rotterdam, 87 keer kleiner",
+   "invalshoek": "De beleving in 15 seconden: Rotterdam in het klein, de nacht, en de oproep om tickets te kopen.",
+   "status": "klaar",
+   "actief": [
+    "1A",
+    "1B"
+   ],
+   "kerst": false,
+   "url": "https://miniworldrotterdam.com/miniatuurwereld",
+   "stem": "Dit is Rotterdam, maar dan zevenentachtig keer kleiner. Met treinen, schepen en zevenentwintigduizend minibewoners. En elke vierentwintig minuten valt de nacht. Koop je tickets op miniworld rotterdam punt com.",
+   "video": {
+    "45": {
+     "mp4": "video/V1_45.mp4",
+     "poster": "video/V1_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V1_916.mp4",
+     "poster": "video/V1_916.jpg"
+    }
+   },
+   "teksten": {
+    "primair": [
+     "Ooit Rotterdam van bovenaf gezien? In Miniworld zie je de stad 87 keer kleiner, met treinen, schepen en 27.000 minibewoners. Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "Rotterdam Centraal, de Erasmusbrug, de haven en de kubuswoningen. Allemaal in het klein, binnen op 650 m². Een uitje voor kinderen en volwassenen, € 10 per persoon. Koop je tickets online.",
+     "Een hele stad op schaal 1:87. Kinderen zoeken de minibewoners, volwassenen herkennen elke straat. Open woensdag tot en met zondag, in de schoolvakanties elke dag. Koop je tickets online.",
+     "Binnenuitje in Rotterdam: de grootste overdekte miniatuurwereld van de Benelux. € 10 per persoon, baby's tot 1 jaar gratis. Koop je tickets online.",
+     "Wat zie je als Rotterdam 87 keer kleiner is? Treinen die rijden, schepen in de haven en elke 24 minuten de nacht. Vlak naast Rotterdam Centraal. Koop je tickets online."
+    ],
+    "koppen": [
+     "Rotterdam, 87 keer kleiner",
+     "Een hele stad op 650 m²",
+     "Binnenuitje naast Centraal",
+     "€ 10 voor kind en volwassene",
+     "27.000 minibewoners zoeken"
+    ],
+    "beschrijving": "Binnen, naast Centraal",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "V2",
+   "set": "1A",
+   "stap": "Zien",
+   "titel": "Kerstvakantie: elke dag open",
+   "invalshoek": "Kerstvakantie in 15 seconden: elke dag open t/m 3 januari, alle lichtjes aan.",
+   "status": "klaar",
+   "actief": [
+    "1A"
+   ],
+   "kerst": true,
+   "url": "https://miniworldrotterdam.com/bezoek",
+   "stem": "Kerstvakantie? Kom binnen kijken. Miniworld is elke dag open, tot en met drie januari. En elke vierentwintig minuten gaan alle lichtjes aan. Koop je tickets op miniworld rotterdam punt com.",
+   "video": {
+    "45": {
+     "mp4": "video/V2_45.mp4",
+     "poster": "video/V2_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V2_916.mp4",
+     "poster": "video/V2_916.jpg"
+    }
+   },
+   "teksten": {
+    "primair": [
+     "Kerstvakantie: Miniworld is elke dag open tot en met 3 januari. Alleen 25 december en 1 januari dicht. Rotterdam in het klein, met alle lichtjes aan. Koop je tickets online.",
+     "Elke 24 minuten valt de nacht en gaan de lichtjes aan. Een warm binnenuitje in de kerstvakantie, € 10 per persoon. Koop je tickets online.",
+     "Vakantie en buiten koud? Kom binnen kijken naar treinen, schepen en 27.000 minibewoners. Weena 745, op 350 meter van Rotterdam Centraal. Koop je tickets online.",
+     "Ook open op tweede kerstdag. In de kerstvakantie elke dag open, op zondag vanaf 13 uur. Baby's tot 1 jaar gratis. Koop je tickets online.",
+     "Dagje uit in de kerstvakantie voor het hele gezin, binnen en droog. Vlak naast Rotterdam Centraal. Koop je tickets online."
+    ],
+    "koppen": [
+     "Kerstvakantie: elke dag open",
+     "Alle lichtjes aan",
+     "Ook open op tweede kerstdag",
+     "€ 10 voor kind en volwassene",
+     "Binnenuitje naast Centraal"
+    ],
+    "beschrijving": "Elke dag open t/m 3 jan",
+    "cta": "BUY_TICKETS"
+   }
+  }
+ ]
+}

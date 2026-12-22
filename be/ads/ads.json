@@ -1,0 +1,541 @@
+{
+ "_uitleg": "Advertentiegalerij Beelen Eye (be/advertenties/). Gemaakt door scripts/be-klantpagina-2026-12-22.mjs in max-marketing-os.",
+ "bijgewerkt": "2026-12-22",
+ "sets": [
+  {
+   "set": "1A Zien",
+   "stap": "Zien",
+   "doelgroep": "Iedereen binnen 30 km van ZUIDYARD, 18 tot 65 jaar, zonder wie de afgelopen 180 dagen al kocht"
+  },
+  {
+   "set": "1B Overwegen",
+   "stap": "Overwegen",
+   "doelgroep": "Bezoekers van beeleneye.nl (30 dagen), winkelwagen zonder aankoop (14 dagen) en wie de helft van een video zag"
+  },
+  {
+   "set": "1D Terugkomen",
+   "stap": "Terugkomen",
+   "doelgroep": "Kopers van de laatste 180 dagen"
+  }
+ ],
+ "concepten": [
+  {
+   "code": "C1A",
+   "set": "1A Zien",
+   "stap": "Zien",
+   "titel": "Rotterdam van boven",
+   "invalshoek": "Hook: “Hoe goed ken jij Rotterdam?” Bekijk het van 57 meter hoog. Het hoogste reuzenrad van Rotterdam, met 360° uitzicht over de stad.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/C1A_feed.jpg",
+    "story": "beelden/C1A_story.jpg",
+    "reels": "beelden/C1A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗛𝗼𝗲 𝗴𝗼𝗲𝗱 𝗸𝗲𝗻 𝗷𝗶𝗷 𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺? 🎡\n\nStap in de Beelen Eye en kijk vanaf 57 meter over de stad.\n\n✅ Hoogste reuzenrad van Rotterdam\n✅ 360° uitzicht over de Maas en de skyline\n✅ € 10 per persoon\n✅ Geen tijdslot nodig\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺 𝘃𝗮𝗻 𝗯𝗼𝘃𝗲𝗻 🌇\n\nErasmusbrug, Euromast, Markthal en de haven. Hoeveel herken jij?\n\n✅ 57 meter hoog, op ZUIDYARD aan de Maashaven\n✅ € 10 per persoon, kinderen onder 1 jaar gratis\n✅ Datum wijzigen kan\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗿𝗼𝗻𝗱𝗷𝗲 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Rotterdam van boven voor € 10",
+     "Hoogste reuzenrad van Rotterdam",
+     "57 meter, 360° uitzicht"
+    ],
+    "beschrijving": "Geen tijdslot nodig",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "C1B",
+   "set": "1A Zien",
+   "stap": "Zien",
+   "titel": "Rotterdam van boven",
+   "invalshoek": "Hook: “Hoogste reuzenrad van Rotterdam” Rotterdam van boven. Haven, schepen en skyline in één rondje.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/C1B_feed.jpg",
+    "story": "beelden/C1B_story.jpg",
+    "reels": "beelden/C1B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗛𝗼𝗲 𝗴𝗼𝗲𝗱 𝗸𝗲𝗻 𝗷𝗶𝗷 𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺? 🎡\n\nStap in de Beelen Eye en kijk vanaf 57 meter over de stad.\n\n✅ Hoogste reuzenrad van Rotterdam\n✅ 360° uitzicht over de Maas en de skyline\n✅ € 10 per persoon\n✅ Geen tijdslot nodig\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺 𝘃𝗮𝗻 𝗯𝗼𝘃𝗲𝗻 🌇\n\nErasmusbrug, Euromast, Markthal en de haven. Hoeveel herken jij?\n\n✅ 57 meter hoog, op ZUIDYARD aan de Maashaven\n✅ € 10 per persoon, kinderen onder 1 jaar gratis\n✅ Datum wijzigen kan\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗿𝗼𝗻𝗱𝗷𝗲 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Rotterdam van boven voor € 10",
+     "Hoogste reuzenrad van Rotterdam",
+     "57 meter, 360° uitzicht"
+    ],
+    "beschrijving": "Geen tijdslot nodig",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "C1C",
+   "set": "1A Zien",
+   "stap": "Zien",
+   "titel": "Rotterdam van boven",
+   "invalshoek": "Hook: “Op ZUIDYARD aan de Maashaven” 57 meter. 360° uitzicht. Kijk over de Maas, de haven en de skyline.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/C1C_feed.jpg",
+    "story": "beelden/C1C_story.jpg",
+    "reels": "beelden/C1C_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗛𝗼𝗲 𝗴𝗼𝗲𝗱 𝗸𝗲𝗻 𝗷𝗶𝗷 𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺? 🎡\n\nStap in de Beelen Eye en kijk vanaf 57 meter over de stad.\n\n✅ Hoogste reuzenrad van Rotterdam\n✅ 360° uitzicht over de Maas en de skyline\n✅ € 10 per persoon\n✅ Geen tijdslot nodig\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺 𝘃𝗮𝗻 𝗯𝗼𝘃𝗲𝗻 🌇\n\nErasmusbrug, Euromast, Markthal en de haven. Hoeveel herken jij?\n\n✅ 57 meter hoog, op ZUIDYARD aan de Maashaven\n✅ € 10 per persoon, kinderen onder 1 jaar gratis\n✅ Datum wijzigen kan\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗿𝗼𝗻𝗱𝗷𝗲 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Rotterdam van boven voor € 10",
+     "Hoogste reuzenrad van Rotterdam",
+     "57 meter, 360° uitzicht"
+    ],
+    "beschrijving": "Geen tijdslot nodig",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "C2A",
+   "set": "1A Zien",
+   "stap": "Zien",
+   "titel": "€ 10, geen tijdslot",
+   "invalshoek": "Hook: “Een rondje met uitzicht” € 10 per persoon. Geen tijdslot nodig. Kom wanneer het jou uitkomt.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/C2A_feed.jpg",
+    "story": "beelden/C2A_story.jpg",
+    "reels": "beelden/C2A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗘𝗲𝗻 𝗿𝗼𝗻𝗱𝗷𝗲 𝗺𝗲𝘁 𝘂𝗶𝘁𝘇𝗶𝗰𝗵𝘁 🎡\n\nVoor € 10 per persoon zie je Rotterdam vanaf 57 meter.\n\n✅ Geen tijdslot nodig, je stapt gewoon in\n✅ Ticket online, datum wijzigen kan\n✅ Kinderen onder 1 jaar gratis\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗭𝗼 𝗴𝗲𝗿𝗲𝗴𝗲𝗹𝗱 🎟️\n\nTicket online, geen tijdslot. Kom wanneer het jou uitkomt.\n\n✅ € 10 per persoon\n✅ Wo t/m zo open, in de kerstvakantie elke dag\n✅ Op ZUIDYARD aan de Maashaven\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "€ 10 per persoon, geen tijdslot",
+     "Een rondje met uitzicht",
+     "Stap in de Beelen Eye"
+    ],
+    "beschrijving": "Ticket online, datum vrij",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "C3A",
+   "set": "1A Zien",
+   "stap": "Zien",
+   "titel": "Herken jij ze?",
+   "invalshoek": "Hook: “Hoe goed ken jij Rotterdam?” Herken jij ze van bovenaf? Erasmusbrug, Euromast en Markthal. Allemaal te zien vanaf 57 meter.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/C3A_feed.jpg",
+    "story": "beelden/C3A_story.jpg",
+    "reels": "beelden/C3A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗛𝗲𝗿𝗸𝗲𝗻 𝗷𝗶𝗷 𝘇𝗲 𝘃𝗮𝗻 𝗯𝗼𝘃𝗲𝗻𝗮𝗳? 👀\n\nVanuit de Beelen Eye zie je de Erasmusbrug, de Euromast en de Markthal.\n\n✅ 57 meter hoog, 360° uitzicht\n✅ € 10 per persoon\n✅ Geen tijdslot nodig\n\n👉 𝗧𝗲𝘀𝘁 𝗷𝗲𝘇𝗲𝗹𝗳: 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Hoe goed ken jij Rotterdam?",
+     "Spot de Euromast van bovenaf",
+     "360° uitzicht voor € 10"
+    ],
+    "beschrijving": "Geen tijdslot nodig",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "C3B",
+   "set": "1A Zien",
+   "stap": "Zien",
+   "titel": "Herken jij ze?",
+   "invalshoek": "Hook: “360° over Rotterdam” Spot de Euromast. En de Erasmusbrug en de Markthal. Hoeveel herken jij?",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/C3B_feed.jpg",
+    "story": "beelden/C3B_story.jpg",
+    "reels": "beelden/C3B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗛𝗲𝗿𝗸𝗲𝗻 𝗷𝗶𝗷 𝘇𝗲 𝘃𝗮𝗻 𝗯𝗼𝘃𝗲𝗻𝗮𝗳? 👀\n\nVanuit de Beelen Eye zie je de Erasmusbrug, de Euromast en de Markthal.\n\n✅ 57 meter hoog, 360° uitzicht\n✅ € 10 per persoon\n✅ Geen tijdslot nodig\n\n👉 𝗧𝗲𝘀𝘁 𝗷𝗲𝘇𝗲𝗹𝗳: 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Hoe goed ken jij Rotterdam?",
+     "Spot de Euromast van bovenaf",
+     "360° uitzicht voor € 10"
+    ],
+    "beschrijving": "Geen tijdslot nodig",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "K1A",
+   "set": "1A Zien",
+   "stap": "Zien",
+   "titel": "Kerstvakantie (ook in 1B)",
+   "invalshoek": "Hook: “Kerstvakantie” Elke dag open t/m 3 januari. Behalve 25 december en 1 januari. Geen tijdslot nodig.",
+   "status": "klaar",
+   "kerst": true,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/K1A_feed.jpg",
+    "story": "beelden/K1A_story.jpg",
+    "reels": "beelden/K1A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗲𝗿𝘀𝘁𝘃𝗮𝗸𝗮𝗻𝘁𝗶𝗲? 𝗘𝗹𝗸𝗲 𝗱𝗮𝗴 𝗼𝗽𝗲𝗻 🎄\n\nDe Beelen Eye is t/m 3 januari elke dag open, behalve op 25 december en 1 januari.\n\n✅ Rotterdam van boven, 57 meter hoog\n✅ € 10 per persoon\n✅ Geen tijdslot nodig\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗿𝗼𝗻𝗱𝗷𝗲 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗩𝗿𝗶𝗷 𝗶𝗻 𝗱𝗲 𝗸𝗲𝗿𝘀𝘁𝘃𝗮𝗸𝗮𝗻𝘁𝗶𝗲? 🎡\n\nNeem iedereen mee voor een rondje met uitzicht over de stad.\n\n✅ Elke dag open t/m 3 januari\n✅ Dicht op 25 december en 1 januari\n✅ € 10 per persoon, geen tijdslot\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Kerstvakantie: elke dag open",
+     "Open t/m 3 januari",
+     "Rotterdam van boven, elke dag"
+    ],
+    "beschrijving": "Dicht op 25 dec en 1 jan",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "K1B",
+   "set": "1A Zien",
+   "stap": "Zien",
+   "titel": "Kerstvakantie",
+   "invalshoek": "Hook: “Vrij in de kerstvakantie?” Rotterdam van boven, elke dag. Open t/m 3 januari, behalve 25 december en 1 januari.",
+   "status": "klaar",
+   "kerst": true,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/K1B_feed.jpg",
+    "story": "beelden/K1B_story.jpg",
+    "reels": "beelden/K1B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗲𝗿𝘀𝘁𝘃𝗮𝗸𝗮𝗻𝘁𝗶𝗲? 𝗘𝗹𝗸𝗲 𝗱𝗮𝗴 𝗼𝗽𝗲𝗻 🎄\n\nDe Beelen Eye is t/m 3 januari elke dag open, behalve op 25 december en 1 januari.\n\n✅ Rotterdam van boven, 57 meter hoog\n✅ € 10 per persoon\n✅ Geen tijdslot nodig\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗿𝗼𝗻𝗱𝗷𝗲 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗩𝗿𝗶𝗷 𝗶𝗻 𝗱𝗲 𝗸𝗲𝗿𝘀𝘁𝘃𝗮𝗸𝗮𝗻𝘁𝗶𝗲? 🎡\n\nNeem iedereen mee voor een rondje met uitzicht over de stad.\n\n✅ Elke dag open t/m 3 januari\n✅ Dicht op 25 december en 1 januari\n✅ € 10 per persoon, geen tijdslot\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Kerstvakantie: elke dag open",
+     "Open t/m 3 januari",
+     "Rotterdam van boven, elke dag"
+    ],
+    "beschrijving": "Dicht op 25 dec en 1 jan",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "R1A",
+   "set": "1B Overwegen",
+   "stap": "Overwegen",
+   "titel": "Je rondje staat klaar",
+   "invalshoek": "Hook: “Nog niet geweest?” Je rondje staat klaar. € 10 p.p., geen tijdslot nodig. Datum wijzigen kan.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/R1A_feed.jpg",
+    "story": "beelden/R1A_story.jpg",
+    "reels": "beelden/R1A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗝𝗲 𝗿𝗼𝗻𝗱𝗷𝗲 𝘀𝘁𝗮𝗮𝘁 𝗸𝗹𝗮𝗮𝗿 🎡\n\nNog niet geweest? Kies je dag en stap in.\n\n✅ € 10 per persoon\n✅ Geen tijdslot nodig\n✅ Datum wijzigen kan\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Je rondje staat klaar",
+     "Kies je dag, stap in",
+     "€ 10 p.p., geen tijdslot"
+    ],
+    "beschrijving": "Datum wijzigen kan",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "R1B",
+   "set": "1B Overwegen",
+   "stap": "Overwegen",
+   "titel": "Je rondje staat klaar",
+   "invalshoek": "Hook: “57 meter uitzicht” Kies je dag, stap in. Ticket online, geen tijdslot nodig.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/R1B_feed.jpg",
+    "story": "beelden/R1B_story.jpg",
+    "reels": "beelden/R1B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗝𝗲 𝗿𝗼𝗻𝗱𝗷𝗲 𝘀𝘁𝗮𝗮𝘁 𝗸𝗹𝗮𝗮𝗿 🎡\n\nNog niet geweest? Kies je dag en stap in.\n\n✅ € 10 per persoon\n✅ Geen tijdslot nodig\n✅ Datum wijzigen kan\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Je rondje staat klaar",
+     "Kies je dag, stap in",
+     "€ 10 p.p., geen tijdslot"
+    ],
+    "beschrijving": "Datum wijzigen kan",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "C2B",
+   "set": "1B Overwegen",
+   "stap": "Overwegen",
+   "titel": "€ 10, geen tijdslot",
+   "invalshoek": "Hook: “Zo geregeld” Geen tijdslot nodig. Ticket online voor € 10 p.p. Datum wijzigen kan.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/C2B_feed.jpg",
+    "story": "beelden/C2B_story.jpg",
+    "reels": "beelden/C2B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗘𝗲𝗻 𝗿𝗼𝗻𝗱𝗷𝗲 𝗺𝗲𝘁 𝘂𝗶𝘁𝘇𝗶𝗰𝗵𝘁 🎡\n\nVoor € 10 per persoon zie je Rotterdam vanaf 57 meter.\n\n✅ Geen tijdslot nodig, je stapt gewoon in\n✅ Ticket online, datum wijzigen kan\n✅ Kinderen onder 1 jaar gratis\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗭𝗼 𝗴𝗲𝗿𝗲𝗴𝗲𝗹𝗱 🎟️\n\nTicket online, geen tijdslot. Kom wanneer het jou uitkomt.\n\n✅ € 10 per persoon\n✅ Wo t/m zo open, in de kerstvakantie elke dag\n✅ Op ZUIDYARD aan de Maashaven\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "€ 10 per persoon, geen tijdslot",
+     "Een rondje met uitzicht",
+     "Stap in de Beelen Eye"
+    ],
+    "beschrijving": "Ticket online, datum vrij",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "C4A",
+   "set": "1B Overwegen",
+   "stap": "Overwegen",
+   "titel": "Maak er een dag van",
+   "invalshoek": "Hook: “Dagje uit in Rotterdam” Maak er een dag van. Op ZUIDYARD ook Spelen bij Beelen, Gigi's Klim World, de Ark van Noach en PIER40.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/bezoek",
+   "beelden": {
+    "feed": "beelden/C4A_feed.jpg",
+    "story": "beelden/C4A_story.jpg",
+    "reels": "beelden/C4A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗠𝗮𝗮𝗸 𝗲𝗿 𝗲𝗲𝗻 𝗱𝗮𝗴 𝘃𝗮𝗻 𝗼𝗽 𝗭𝗨𝗜𝗗𝗬𝗔𝗥𝗗 🎡\n\nNa je rondje in de Beelen Eye is er nog genoeg te doen aan de Maashaven.\n\n✅ Spelen bij Beelen en Gigi's Klim World\n✅ De Ark van Noach\n✅ Eten aan het water bij PIER40\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗱𝗮𝗴 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗚𝗮 𝗷𝗲 𝗻𝗮𝗮𝗿 𝗦𝗽𝗲𝗹𝗲𝗻 𝗯𝗶𝗷 𝗕𝗲𝗲𝗹𝗲𝗻? 🎟️\n\nDan zit er een rondje in de Beelen Eye bij je ticket.\n\n✅ 57 meter hoog, 360° uitzicht\n✅ Ingang via de entree van Spelen bij Beelen\n✅ Op ZUIDYARD aan de Maashaven\n\n👉 𝗟𝗲𝗲𝘀 𝗵𝗼𝗲 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Maak er een dag van op ZUIDYARD",
+     "Dagje uit aan de Maashaven",
+     "Rondje Beelen Eye erbij"
+    ],
+    "beschrijving": "Rotterdam-Zuid",
+    "cta": "LEARN_MORE"
+   }
+  },
+  {
+   "code": "C5A",
+   "set": "1B Overwegen",
+   "stap": "Overwegen",
+   "titel": "Zo kom je er",
+   "invalshoek": "Hook: “Zo kom je er” Aan de Maashaven. Doklaan 40, ingang via de entree van Spelen bij Beelen.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/bereikbaarheid",
+   "beelden": {
+    "feed": "beelden/C5A_feed.jpg",
+    "story": "beelden/C5A_story.jpg",
+    "reels": "beelden/C5A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗭𝗼 𝗸𝗼𝗺 𝗷𝗲 𝗯𝗶𝗷 𝗱𝗲 𝗕𝗲𝗲𝗹𝗲𝗻 𝗘𝘆𝗲 📍\n\nDoklaan 40, ingang via de entree van Spelen bij Beelen.\n\n✅ Metro Maashaven, ongeveer 15 minuten lopen\n✅ Watertaxi tot halte ZuidYard\n✅ Parkeren voor € 4 per uur\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗯𝗲𝘇𝗼𝗲𝗸 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Zo kom je er",
+     "Aan de Maashaven in Rotterdam",
+     "Metro, watertaxi of auto"
+    ],
+    "beschrijving": "Doklaan 40, Rotterdam",
+    "cta": "LEARN_MORE"
+   }
+  },
+  {
+   "code": "C6A",
+   "set": "1D Terugkomen",
+   "stap": "Terugkomen",
+   "titel": "Cadeaubon",
+   "invalshoek": "Hook: “Cadeautip” Geef Rotterdam van boven. Cadeaubon van € 30 of € 60, twee jaar geldig.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "beelden": {
+    "feed": "beelden/C6A_feed.jpg",
+    "story": "beelden/C6A_story.jpg",
+    "reels": "beelden/C6A_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗚𝗲𝗲𝗳 𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺 𝘃𝗮𝗻 𝗯𝗼𝘃𝗲𝗻 𝗰𝗮𝗱𝗲𝗮𝘂 🎁\n\nEen cadeaubon van de Beelen Eye: voor een rondje met uitzicht.\n\n✅ € 30 of € 60\n✅ Twee jaar geldig\n✅ Meteen als PDF in je mail\n\n👉 𝗕𝗲𝘀𝘁𝗲𝗹 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Cadeautip: Rotterdam van boven",
+     "Cadeaubon van € 30 of € 60",
+     "Twee jaar geldig"
+    ],
+    "beschrijving": "Meteen in je mail",
+    "cta": "SHOP_NOW"
+   }
+  },
+  {
+   "code": "C4B",
+   "set": "1D Terugkomen",
+   "stap": "Terugkomen",
+   "titel": "Maak er een dag van",
+   "invalshoek": "Hook: “Ga je naar Spelen bij Beelen?” Een rondje zit erbij. Bij een ticket voor Spelen bij Beelen maak je ook een rondje in de Beelen Eye.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/bezoek",
+   "beelden": {
+    "feed": "beelden/C4B_feed.jpg",
+    "story": "beelden/C4B_story.jpg",
+    "reels": "beelden/C4B_reels.jpg"
+   },
+   "teksten": {
+    "primair": [
+     "𝗠𝗮𝗮𝗸 𝗲𝗿 𝗲𝗲𝗻 𝗱𝗮𝗴 𝘃𝗮𝗻 𝗼𝗽 𝗭𝗨𝗜𝗗𝗬𝗔𝗥𝗗 🎡\n\nNa je rondje in de Beelen Eye is er nog genoeg te doen aan de Maashaven.\n\n✅ Spelen bij Beelen en Gigi's Klim World\n✅ De Ark van Noach\n✅ Eten aan het water bij PIER40\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗱𝗮𝗴 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗚𝗮 𝗷𝗲 𝗻𝗮𝗮𝗿 𝗦𝗽𝗲𝗹𝗲𝗻 𝗯𝗶𝗷 𝗕𝗲𝗲𝗹𝗲𝗻? 🎟️\n\nDan zit er een rondje in de Beelen Eye bij je ticket.\n\n✅ 57 meter hoog, 360° uitzicht\n✅ Ingang via de entree van Spelen bij Beelen\n✅ Op ZUIDYARD aan de Maashaven\n\n👉 𝗟𝗲𝗲𝘀 𝗵𝗼𝗲 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Maak er een dag van op ZUIDYARD",
+     "Dagje uit aan de Maashaven",
+     "Rondje Beelen Eye erbij"
+    ],
+    "beschrijving": "Rotterdam-Zuid",
+    "cta": "LEARN_MORE"
+   }
+  }
+ ],
+ "videos": [
+  {
+   "code": "V1",
+   "set": "1A Zien",
+   "stap": "Zien",
+   "titel": "Rotterdam van boven",
+   "invalshoek": "Video van 14 à 15 seconden met stem en eigen muziek, eindkaart met beeleneye.nl en de knop “Stap in”.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "stem": "Hoe goed ken jij Rotterdam? Stap in het reuzenrad en kijk vanaf 57 meter over de stad. De Erasmusbrug, de Euromast, de haven. € 10 per persoon. Koop je ticket online.",
+   "video": {
+    "45": {
+     "mp4": "video/V1_45.mp4",
+     "poster": "video/V1_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V1_916.mp4",
+     "poster": "video/V1_916.jpg"
+    }
+   },
+   "teksten": {
+    "primair": [
+     "𝗛𝗼𝗲 𝗴𝗼𝗲𝗱 𝗸𝗲𝗻 𝗷𝗶𝗷 𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺? 🎡\n\nStap in de Beelen Eye en kijk vanaf 57 meter over de stad.\n\n✅ Hoogste reuzenrad van Rotterdam\n✅ 360° uitzicht over de Maas en de skyline\n✅ € 10 per persoon\n✅ Geen tijdslot nodig\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗥𝗼𝘁𝘁𝗲𝗿𝗱𝗮𝗺 𝘃𝗮𝗻 𝗯𝗼𝘃𝗲𝗻 🌇\n\nErasmusbrug, Euromast, Markthal en de haven. Hoeveel herken jij?\n\n✅ 57 meter hoog, op ZUIDYARD aan de Maashaven\n✅ € 10 per persoon, kinderen onder 1 jaar gratis\n✅ Datum wijzigen kan\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗿𝗼𝗻𝗱𝗷𝗲 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Rotterdam van boven voor € 10",
+     "Hoogste reuzenrad van Rotterdam",
+     "57 meter, 360° uitzicht"
+    ],
+    "beschrijving": "Geen tijdslot nodig",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "V2",
+   "set": "1A Zien en 1B Overwegen",
+   "stap": "Zien",
+   "titel": "Een rondje met uitzicht",
+   "invalshoek": "Video van 14 à 15 seconden met stem en eigen muziek, eindkaart met beeleneye.nl en de knop “Stap in”.",
+   "status": "klaar",
+   "kerst": false,
+   "url": "https://beeleneye.nl/",
+   "stem": "Een rondje met uitzicht, voor € 10 per persoon. Geen tijdslot nodig: je stapt gewoon in. En maak er een dag van op ZUIDYARD, aan de Maashaven. Koop je ticket online.",
+   "video": {
+    "45": {
+     "mp4": "video/V2_45.mp4",
+     "poster": "video/V2_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V2_916.mp4",
+     "poster": "video/V2_916.jpg"
+    }
+   },
+   "teksten": {
+    "primair": [
+     "𝗘𝗲𝗻 𝗿𝗼𝗻𝗱𝗷𝗲 𝗺𝗲𝘁 𝘂𝗶𝘁𝘇𝗶𝗰𝗵𝘁 🎡\n\nVoor € 10 per persoon zie je Rotterdam vanaf 57 meter.\n\n✅ Geen tijdslot nodig, je stapt gewoon in\n✅ Ticket online, datum wijzigen kan\n✅ Kinderen onder 1 jaar gratis\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗭𝗼 𝗴𝗲𝗿𝗲𝗴𝗲𝗹𝗱 🎟️\n\nTicket online, geen tijdslot. Kom wanneer het jou uitkomt.\n\n✅ € 10 per persoon\n✅ Wo t/m zo open, in de kerstvakantie elke dag\n✅ Op ZUIDYARD aan de Maashaven\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "€ 10 per persoon, geen tijdslot",
+     "Een rondje met uitzicht",
+     "Stap in de Beelen Eye"
+    ],
+    "beschrijving": "Ticket online, datum vrij",
+    "cta": "BUY_TICKETS"
+   }
+  },
+  {
+   "code": "V3",
+   "set": "1A Zien en 1B Overwegen",
+   "stap": "Zien",
+   "titel": "Kerstvakantie",
+   "invalshoek": "Video van 14 à 15 seconden met stem en eigen muziek, eindkaart met beeleneye.nl en de knop “Stap in” (kerst: “Plan je rondje”).",
+   "status": "klaar",
+   "kerst": true,
+   "url": "https://beeleneye.nl/",
+   "stem": "Kerstvakantie? Het reuzenrad is elke dag open, tot en met 3 januari. Alleen op eerste kerstdag en nieuwjaarsdag niet. Rotterdam van boven, voor € 10. Koop je ticket online.",
+   "video": {
+    "45": {
+     "mp4": "video/V3_45.mp4",
+     "poster": "video/V3_45.jpg"
+    },
+    "916": {
+     "mp4": "video/V3_916.mp4",
+     "poster": "video/V3_916.jpg"
+    }
+   },
+   "teksten": {
+    "primair": [
+     "𝗞𝗲𝗿𝘀𝘁𝘃𝗮𝗸𝗮𝗻𝘁𝗶𝗲? 𝗘𝗹𝗸𝗲 𝗱𝗮𝗴 𝗼𝗽𝗲𝗻 🎄\n\nDe Beelen Eye is t/m 3 januari elke dag open, behalve op 25 december en 1 januari.\n\n✅ Rotterdam van boven, 57 meter hoog\n✅ € 10 per persoon\n✅ Geen tijdslot nodig\n\n👉 𝗣𝗹𝗮𝗻 𝗷𝗲 𝗿𝗼𝗻𝗱𝗷𝗲 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹",
+     "𝗩𝗿𝗶𝗷 𝗶𝗻 𝗱𝗲 𝗸𝗲𝗿𝘀𝘁𝘃𝗮𝗸𝗮𝗻𝘁𝗶𝗲? 🎡\n\nNeem iedereen mee voor een rondje met uitzicht over de stad.\n\n✅ Elke dag open t/m 3 januari\n✅ Dicht op 25 december en 1 januari\n✅ € 10 per persoon, geen tijdslot\n\n👉 𝗞𝗼𝗼𝗽 𝗷𝗲 𝘁𝗶𝗰𝗸𝗲𝘁 𝗼𝗽 𝗯𝗲𝗲𝗹𝗲𝗻𝗲𝘆𝗲.𝗻𝗹"
+    ],
+    "koppen": [
+     "Kerstvakantie: elke dag open",
+     "Open t/m 3 januari",
+     "Rotterdam van boven, elke dag"
+    ],
+    "beschrijving": "Dicht op 25 dec en 1 jan",
+    "cta": "BUY_TICKETS"
+   }
+  }
+ ]
+}
