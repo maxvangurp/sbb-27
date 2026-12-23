@@ -3,7 +3,7 @@
 // Opslag via de Edge Function klantfeedback (Aizy). Elementen: [data-item] krijgt een feedbackknop, input[data-akkoord] een akkoordvinkje.
 (() => {
   const API = 'https://dswcmplccvxbyrhcicrp.supabase.co/functions/v1/klantfeedback';
-  const KLANT = 'sbb';
+  const KLANT = window.FB_KLANT || 'sbb';
   const pagina = location.pathname;
   let data = { feedback: [], akkoord: {} };
 
