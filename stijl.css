@@ -215,3 +215,6 @@ footer img{height:34px}
 .fb-blok .fb-knop{margin-right:6px}
 
 .menu nav a.merk{border-style:dashed}
+
+/* Eye-menu op mobiel: tabbladen op eigen regel (23 dec 2026) */
+@media(max-width:700px){.menu:has(.terug){flex-wrap:wrap}.menu:has(.terug) nav{order:3;flex:1 0 100%}}
