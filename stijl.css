@@ -218,3 +218,4 @@ footer img{height:34px}
 
 /* Eye-menu op mobiel: tabbladen op eigen regel (23 dec 2026) */
 @media(max-width:700px){.menu:has(.terug){flex-wrap:wrap}.menu:has(.terug) nav{order:3;flex:1 0 100%}}
+@media(max-width:700px){body:has(.menu .terug) header.band .in{padding-top:44px}}
